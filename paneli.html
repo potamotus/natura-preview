@@ -322,7 +322,7 @@ body.b6 .g .help a{border-bottom-color:rgba(31,29,26,.25)}
 .calc .ch:active{transform:scale(.97)}
 .calc .ch.open{background:#fff;box-shadow:inset 0 0 0 2px #5E6E38}
 .calc .ch:focus{outline:none}
-.calc .pop{position:absolute;z-index:20;min-width:180px;padding:6px;background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(31,29,26,.06),0 12px 32px rgba(31,29,26,.14);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top left;pointer-events:none;transition:opacity .16s ease,transform .2s cubic-bezier(.2,.8,.2,1)}
+.calc .pop{position:absolute;z-index:20;width:max-content;min-width:180px;max-width:calc(100vw - 24px);padding:6px;background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(31,29,26,.06),0 12px 32px rgba(31,29,26,.14);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top left;pointer-events:none;transition:opacity .16s ease,transform .2s cubic-bezier(.2,.8,.2,1)}
 .calc .pop.on{opacity:1;transform:none;pointer-events:auto}
 .calc .pop button{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;min-height:48px;padding:0 14px;border:0;border-radius:11px;background:none;font:inherit;font-size:1em;letter-spacing:inherit;color:rgba(31,29,26,.5);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap}
 .calc .pop button:hover{background:#F5F2ED;color:#1F1D1A}
@@ -348,26 +348,11 @@ body.b6 .g .help a{border-bottom-color:rgba(31,29,26,.25)}
 .g .btn .bk:not(.set){display:none!important}
 /* plaster: product cards and the mission band read as a trowelled clay wall, quietly */
 .g,.ms{position:relative;isolation:isolate}
-.g:after,.ms:after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background:url(tex.jpg) center/cover no-repeat;mix-blend-mode:soft-light;opacity:.5}
+.ms:after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background:url(tex.jpg) center/cover no-repeat;mix-blend-mode:soft-light;opacity:.5}
 .ms:after{opacity:.35}
 /* phones: the card reads top to bottom: what it is, the product, its colours, then buying. Buy line variants via body[data-buy] */
 @media(max-width:760px){
-body .goods article.g{display:flex!important;flex-direction:column;aspect-ratio:auto!important;min-height:0!important;height:auto!important;padding:30px 0 26px!important}
-body .goods article.g{border-radius:16px;overflow:hidden;clip-path:inset(0 round 16px)}
-body .goods .g .t{display:contents!important}
-body .goods .g .t>*{margin-left:24px!important;margin-right:24px!important}
-body .goods .g h2{order:1;margin-top:0!important}
-body .goods .g .what{order:2;margin-top:4px!important}
-body .goods .g .im{order:3;position:relative!important;inset:auto!important;left:auto!important;top:auto!important;bottom:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/11;transform:none!important;margin:6px 0 0}
 body .goods .g .trk{overflow-y:hidden!important;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
-body .goods .g .im{overflow:hidden}
-body .goods .g .trk img{width:100%;height:100%;object-fit:cover;transform:scale(1.22)}
-body .goods .g .cl{order:4;display:block;height:20px;line-height:20px;margin:16px 24px 10px!important;overflow:hidden;white-space:nowrap}
-body .hero img#ph{object-position:100% 50%!important}
-body .goods .g .sw{order:4;margin-top:0!important}
-body .goods .g .swn{order:4;min-height:1.3em;margin-top:12px!important;line-height:1.3}
-body .goods .g .act{order:5}
-body .goods .g .help{order:6}
 body.b6 .g .act{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin-top:22px!important}
 body.b6 .g .act .btn{display:flex;align-items:center;min-height:52px;text-decoration:none;border:0;box-shadow:none;background:none;color:#1F1D1A;font-size:17px;letter-spacing:-.01em}
 body.b6 .g .act .btn:before{display:none}
@@ -402,30 +387,16 @@ body.k .hero img{object-position:50% 8%}
 .hero:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(20,14,10,.7))}
 .g .btn .bk.set{display:inline}
 /* the house goes up panel by panel: one background, one house, no scroll tricks */
-.bld{max-width:1200px;margin:0 auto;padding:0 4vw clamp(80px,10vw,150px);box-sizing:content-box;font-size:clamp(26px,2.5vw,38px);line-height:1.2;letter-spacing:-.03em;color:rgba(31,29,26,.55)}
-.bld h2{display:inline;font:inherit;font-weight:600;color:#1F1D1A}
-.bld button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;transition:color .25s}
-.bld .sp button.on{color:#1F1D1A}@media(hover:hover){.bld button:hover{color:#1F1D1A}}
-.bld button:focus-visible{outline:2px solid #5E6E38;outline-offset:4px;border-radius:2px}
-.bld .sp{margin:0}.bld .nb{white-space:nowrap}
-.bld canvas{display:block;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 50%;margin:clamp(24px,2.6vw,36px) 0 clamp(18px,1.8vw,26px);background:#8d8f92}
-.bld .ft2{display:flex;justify-content:space-between;align-items:baseline;gap:32px;font-size:clamp(18px,1.4vw,21px);line-height:1.35;letter-spacing:-.01em}
-.bld .ft2 p{margin:0;min-height:1.35em}
-.bld .ft2 button{white-space:nowrap}
-.bld .ft2 p button,.bld .ft2>button{color:#1F1D1A;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
 .vd{position:fixed;inset:0;z-index:40;display:none;place-items:center;padding:4vw;background:rgba(20,14,10,.88)}
 .vd.on{display:grid}
-.vd div{width:min(1200px,100%,calc((100svh - 160px)*16/9));aspect-ratio:16/9;background:#000}
+.vd div{width:min(1400px,100%,calc((100svh - 150px)*16/9));aspect-ratio:16/9;background:#000 center/cover}.vd .up{width:min(100%,calc((100svh - 150px)*9/16));aspect-ratio:9/16}.vd a{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font:500 17px var(--f),sans-serif;color:#fff;padding:12px;white-space:nowrap}@media(max-width:760px){.vd{padding:0}}
 .vd iframe{width:100%;height:100%;border:0;display:block}
 .vd button{position:absolute;top:24px;right:4vw;font:500 17px var(--f),sans-serif;color:#fff;background:none;border:0;padding:10px 0;cursor:pointer}
-@media(max-width:760px){.bld{padding-left:0;padding-right:0}.bld .sp,.bld .ft2{padding-left:6vw;padding-right:6vw}.bld canvas{aspect-ratio:1;object-position:93% 50%}.bld .ft2 p{min-height:2.7em}}
-.calc .ch{margin-right:.04em}.calc .cr a{color:#1F1D1A;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}.calc .cr{margin-top:0;line-height:1.4;color:rgba(31,29,26,.45)}.calc .cr b{font-weight:600;color:#1F1D1A;white-space:nowrap}
+.calc .ch{margin-right:.04em}
 @media(min-width:761px){.story .st:nth-child(4) .si{order:2}}
 .cg:not(:where(.ct>.cg)){font-size:14px!important;line-height:1.35!important;letter-spacing:0!important;color:rgba(31,29,26,.5)!important;margin:12px 0 0!important;padding:0!important;max-width:none!important}
 .cg button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:6px 0;margin:-6px 0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
-@media(hover:hover){.cg button:hover{color:#1F1D1A}.cg.h button:hover{color:#fff}}
-.cg.h{position:absolute;z-index:2;right:4vw;bottom:calc(5vh + 6px);margin:0!important;color:rgba(255,255,255,.75)!important}
-.g .im .cg{position:absolute;z-index:3;left:24px;bottom:18px;margin:0!important;transition:opacity .25s}.g .im .cg button{display:block;text-align:left}.g .im .cg.off{opacity:0;pointer-events:none;visibility:hidden}
+@media(hover:hover){.cg button:hover{color:#1F1D1A}}
 @media(min-width:761px){.story .st:nth-child(2) .sw2,.story .st:nth-child(4) .sw2{order:2}}
 .rl{position:fixed;inset:0;z-index:35;display:grid;place-items:center;padding:24px;background:rgba(25,20,15,.38);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
 .rl.on{opacity:1;visibility:visible;transition-delay:0s}
@@ -435,9 +406,8 @@ body.k .hero img{object-position:50% 8%}
 .rl .x:before,.rl .x:after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:#1F1D1A;transform:translate(-50%,-50%) rotate(45deg)}.rl .x:after{transform:translate(-50%,-50%) rotate(-45deg)}
 .rl .rh{margin:0 0 32px;font-size:clamp(22px,1.75vw,27px);line-height:1.22;letter-spacing:-.02em;color:rgba(31,29,26,.55)}.rl .rh b{color:#1F1D1A;font-weight:600}
 .rl .rg{columns:2;column-gap:20px}.rl figure{margin:0 0 24px;break-inside:avoid}.rl img{display:block;width:100%;height:auto}.rl figcaption{margin-top:8px;font-size:15px;color:rgba(31,29,26,.62)}
-@media(max-width:760px){.cg.h{left:6vw;right:auto;bottom:calc(10vh - 34px)}.g .im{overflow:visible!important;margin-bottom:38px}.g .im .cg{left:24px;bottom:-14px}.g .im .cg button{display:inline}.story .cg{padding:0 6vw!important}.bld .cg{padding:0 6vw!important}.rl{padding:max(56px,env(safe-area-inset-top)) 10px 10px}.rl aside{height:100%;border-radius:22px;padding:28px 24px}.rl .x{top:0;margin:-8px -6px 0 0}.rl .rg{columns:1}}
-@media(min-width:761px) and (max-width:1100px){.top nav a{white-space:nowrap}.top nav a[href="#qa"],.top nav a[href="#why"],.top nav a[href="#calc"]{display:none}.g .im .cg{left:18px;width:92px}.g .t .act{flex-wrap:wrap;gap:10px 22px}.g .t .act a{white-space:nowrap;margin-left:0!important}}
-@media(min-width:761px){.top .r a{white-space:nowrap}}@media(min-width:1101px) and (max-width:1280px){.top nav a{white-space:nowrap}.top nav a[href="#qa"],.top nav a[href="#why"]{display:none}}@media(min-width:761px) and (max-width:1000px){.top nav a[href="#contacts"],.top .r a:first-child{display:none}}
+@media(min-width:761px) and (max-width:1100px){.top nav a{white-space:nowrap}.g .t .act{flex-wrap:wrap;gap:10px 22px}.g .t .act a{white-space:nowrap;margin-left:0!important}}
+@media(min-width:761px){.top .r a{white-space:nowrap}}@media(min-width:1101px) and (max-width:1280px){.top nav a{white-space:nowrap}}
 .qa{max-width:1200px;margin:0 auto;padding:0 4vw clamp(80px,10vw,150px);box-sizing:content-box}
 .qa h2{font-size:clamp(26px,2.6vw,40px);line-height:1.14;letter-spacing:-.03em;font-weight:600;margin:0 0 clamp(32px,3.6vw,56px)}
 .qa h2 span{color:rgba(31,29,26,.45)}
@@ -448,45 +418,70 @@ body.k .hero img{object-position:50% 8%}
 @media(max-width:760px){.qa{padding-left:6vw;padding-right:6vw}.qa dl{grid-template-columns:1fr;gap:28px}}
 .calc .nt{margin-top:1.4em;font-size:clamp(18px,1.4vw,21px);line-height:1.35;letter-spacing:-.01em;color:rgba(31,29,26,.5);max-width:34em}
 /* generated product shots melt into the card; real photos keep their edges */
-@media(min-width:761px){.g .sl:first-child{-webkit-mask:linear-gradient(90deg,#000 80%,transparent);mask:linear-gradient(90deg,#000 80%,transparent)}}
-@media(max-width:760px){.g .sl:first-child{-webkit-mask:linear-gradient(transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
-body .goods #panel .im{aspect-ratio:4/3}#panel .sl:first-child{-webkit-mask:linear-gradient(transparent,#000 3.5%,#000 96.5%,transparent);mask:linear-gradient(transparent,#000 3.5%,#000 96.5%,transparent)}
-body #kit .btn .bz,body #kit .btn .bp{display:none!important}}
-/* every picture melts into the clay towards the text: no frame, no hard edge */
-@media(min-width:761px){.g .sl:not(:first-child){-webkit-mask:linear-gradient(90deg,#000 55%,rgba(0,0,0,.75) 70%,rgba(0,0,0,.25) 84%,transparent 95%);mask:linear-gradient(90deg,#000 55%,rgba(0,0,0,.75) 70%,rgba(0,0,0,.25) 84%,transparent 95%)}}
-@media(max-width:760px){.g .sl:not(:first-child){-webkit-mask:linear-gradient(transparent,rgba(0,0,0,.6) 9%,#000 20%,#000 80%,rgba(0,0,0,.6) 91%,transparent);mask:linear-gradient(transparent,rgba(0,0,0,.6) 9%,#000 20%,#000 80%,rgba(0,0,0,.6) 91%,transparent)}}
-.g .sl:not(:first-child) img{object-position:50% 50%}
-.dr .pic{background-repeat:no-repeat!important;background-size:cover!important}
+@media(max-width:760px){body #kit .btn .bz,body #kit .btn .bp{display:none!important}}
+.dr .pic{background-repeat:no-repeat!important;background-size:contain!important;background-position:50% 50%!important}
 @media(min-width:761px){.dr .pic{background-position:var(--px,50%) 50%}}
-@media(max-width:760px){body .goods .g .trk img{transform:none}}
-.ft a{color:inherit;text-decoration:none}@media(max-width:760px){.ft{flex-wrap:wrap;gap:22px 16px}.ft a{flex:0 0 100%;order:-1;color:#1F1D1A;font-size:16px}}
+
+.top nav a,.top .r a{white-space:nowrap}@media(min-width:761px) and (max-width:960px){.top .r a:first-child,.top nav a[href="#m"]{display:none}}
+.calc .cq{line-height:1.6}.calc input,.calc .ch{line-height:1.2}.calc .rw{grid-template-columns:1fr auto;column-gap:1em;row-gap:0;padding:.3em 0}.calc .rw .n{order:1}.calc .rw .s{order:2}.calc .rw .q{order:3;text-align:left}.calc .rw .b{order:4}
+@media(min-width:761px){.calc{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:clamp(32px,5vw,80px);align-items:first baseline}.calc .cr{grid-column:2;grid-row:1/3;margin-top:0}.calc .nt{grid-column:1;grid-row:2;margin-top:1em}.calc .rw:first-child{padding-top:0}}
+.hero img#ph{object-position:50% 60%!important}#hw{position:absolute;visibility:hidden}.hero #hf{display:none}.hero.go #hw{visibility:visible}.hero{touch-action:pan-y}
+.hero:before{background:linear-gradient(rgba(16,18,22,.62),rgba(16,18,22,0))!important}.hero:after{inset:68% 0 0}.hero .cap{pointer-events:none}@media(max-width:760px){.hero img#ph{object-position:47% 60%!important}}
+/* one card under another: the picture has its own column, the words have theirs, so they never touch */
+body.c5 .goods .g{display:grid;grid-template-columns:56% 1fr;align-items:center;height:auto;min-height:0;aspect-ratio:auto;background:#bdab9d;overflow:hidden}
+body.c5 .goods .g .im{position:relative;width:100%;height:clamp(480px,44vw,600px);aspect-ratio:auto;overflow:hidden}
+body.c5 .goods .g .im img{-webkit-mask:none;mask:none;object-position:50% 50%;transform:none}
+/* the clay is the card itself and never moves; a thing drives in over it, a photo slides over the thing */
+body.c5 .goods .g .trk{position:relative;display:block;overflow:hidden!important;touch-action:pan-y;cursor:grab}body.c5 .goods .g .sl{position:absolute;inset:0;visibility:hidden}body.c5 .goods .g .sl.on{visibility:visible}body.c5 .goods .g .sl:not(.ob){overflow:hidden}body.c5 .goods .g .sl.ob{overflow:visible}body.c5 .goods .g .sl.ob img{object-fit:contain}body.c5 .goods .g .trk,body.c5 .goods .g .im{overflow:visible!important}body.c5 .goods .g .trk:active{cursor:grabbing}
+body.c5 .goods .g .t{position:static;display:block;transform:none;padding:40px clamp(32px,4vw,56px)}
+@media(max-width:760px){body.c5 .goods{padding:16px 4vw 32px;gap:12px}body.c5 .goods .g{display:block;border-radius:16px}body.c5 .goods .g .im{height:auto;aspect-ratio:1}body.c5 .goods .g .t{padding:4px 6vw 26px}}
+.bld,.rv{max-width:1200px;margin:0 auto;padding:0 4vw clamp(80px,10vw,150px);box-sizing:content-box}
+.bld h2,.rv h2{margin:0 0 clamp(24px,2.6vw,36px);font-size:clamp(26px,2.6vw,40px);line-height:1.14;letter-spacing:-.03em;font-weight:600;color:#1F1D1A}.rv h2 span{color:rgba(31,29,26,.45)}
+.bld button,.rv button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}.bld button:focus-visible,.rv button:focus-visible{outline:2px solid #fff;outline-offset:3px}.rv button:focus-visible{outline-color:#5E6E38}
+.bld .bw{position:relative;overflow:hidden;color:#fff;max-width:calc(94svh*1.386);background:#8d8f92}.bld canvas{display:block;width:100%;aspect-ratio:1536/1108;object-fit:cover;object-position:50% 0;cursor:pointer;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.bld .bw:before,.bld .bw:after{content:"";position:absolute;left:0;right:0;pointer-events:none}.bld .bw:before{top:0;height:110px;background:linear-gradient(rgba(20,22,26,.5),rgba(20,22,26,0))}.bld .bw:after{bottom:0;height:38%;background:linear-gradient(rgba(14,18,8,0),rgba(14,18,8,.66))}
+.bld .bs{position:absolute;z-index:2;left:22px;right:22px;top:0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.bld .bs button{position:relative;padding:32px 0 12px;text-align:left;font-size:16px;font-weight:500;line-height:1.2;letter-spacing:-.005em}.bld .bs button:before,.bld .bs button:after{content:"";position:absolute;left:0;top:18px;width:100%;height:3px;border-radius:2px;background:rgba(255,255,255,.4)}.bld .bs button:after{background:#fff;transform:scaleX(var(--k,0));transform-origin:0 50%}
+.bld #bt{position:absolute;z-index:2;left:22px;bottom:22px;margin:0;max-width:17em;font-size:clamp(22px,2.1vw,30px);line-height:1.18;letter-spacing:-.02em;font-weight:500;pointer-events:none}.bld #bt b{display:none}
+.bld .ct3{position:absolute;z-index:2;right:22px;bottom:22px;display:flex;gap:10px}.bld .ct3 button{position:relative;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);transition:opacity .25s,background .2s}.bld .ct3 button:hover{background:#fff}.bld .ct3 button:disabled{opacity:.45;pointer-events:none}
+.bld .ar:after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border:solid #1F1D1A;border-width:0 1.8px 1.8px 0;transform:translate(-65%,-50%) rotate(-45deg)}.bld .ar.l:after{transform:translate(-35%,-50%) rotate(135deg)}
+.bld .pp:after{content:"";position:absolute;left:50%;top:50%;width:14px;height:16px;transform:translate(-50%,-50%);background:linear-gradient(90deg,#1F1D1A 5px,transparent 5px 9px,#1F1D1A 9px)}.bld .off .pp:after{width:15px;height:18px;transform:translate(-38%,-50%);background:#1F1D1A;clip-path:polygon(0 0,100% 50%,0 100%)}
+.bld .end .pp:after{width:15px;height:15px;background:none;border:1.9px solid #1F1D1A;border-right-color:transparent;border-radius:50%;transform:translate(-50%,-50%) rotate(-45deg)}.bld .end .pp:before{content:"";position:absolute;left:50%;top:50%;border:4.5px solid transparent;border-left:6px solid #1F1D1A;transform:translate(1px,-13.5px)}
+.bld .pz{position:absolute;z-index:1;left:50%;top:50%;width:96px;height:96px;margin:-48px;border-radius:50%;background:rgba(255,255,255,.94);opacity:0;transform:scale(.8);transition:opacity .2s,transform .25s cubic-bezier(.2,.7,.2,1);pointer-events:none}.bld .off .pz{opacity:1;transform:none}.bld .pz:after,.rv .v i:after{content:"";position:absolute;left:50%;top:50%;width:28px;height:34px;transform:translate(-38%,-50%);background:#1F1D1A;clip-path:polygon(0 0,100% 50%,0 100%)}
+.bld .cg{margin:12px 0 0!important}.rv .rvm{margin-top:14px}.rv .rvm[hidden]{display:none}.rv .mr{display:block;margin:28px auto 0;padding:16px 30px;border-radius:99px;border:1px solid rgba(31,29,26,.28);font-size:17px;letter-spacing:-.01em;transition:background .2s,color .2s}@media(hover:hover){.rv .mr:hover{background:#1F1D1A;color:#fff}}@media(max-width:760px){.rv .rvm{margin-top:6px}.rv .mr{margin-top:20px}.rv .big~:last-child:nth-child(even){grid-column:1/-1;aspect-ratio:2}}
+.rv .rvg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.rv .rvg button,.rv .v{position:relative;display:block;overflow:hidden;aspect-ratio:3/2}.rv .rvg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}@media(hover:hover){.rv .rvg button:hover img,.rv .v:hover img{transform:scale(1.025)}}
+.rv .big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}.rv .v img{object-position:50% 40%}.rv .v:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(16,12,8,.72))}.rv .v b{position:absolute;z-index:1;left:26px;bottom:24px;display:flex;align-items:center;gap:18px;color:#fff;font-size:clamp(22px,2.1vw,30px);font-weight:600;letter-spacing:-.02em;text-align:left}.rv .v i{position:relative;flex:none;width:84px;height:84px;border-radius:50%;background:#fff}.rv .v i:after{width:25px;height:30px}.rv .v:not(.big) b{left:18px;bottom:16px;gap:12px;font-size:19px}.rv .v:not(.big) i{width:44px;height:44px}.rv .v:not(.big) i:after{width:13px;height:16px}
+@media(max-width:760px){.bld,.rv{padding-left:0;padding-right:0}.bld h2,.rv h2{padding:0 6vw}.bld .bw{max-width:none}.bld canvas{aspect-ratio:5/7;object-position:92% 0}.bld .bs{left:12px;right:12px;gap:4px}.bld .bs button{height:44px;padding:0}.bld .bs button:before,.bld .bs button:after{top:12px}.bld .bs span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.bld .bw:after{height:46%}.bld #bt{left:6vw;right:6vw;bottom:76px;max-width:none;font-size:21px;line-height:1.2}.bld #bt b{display:inline}.bld .ct3{left:6vw;right:auto;bottom:16px}.bld .ct3 button{width:46px;height:46px}.bld .pz{width:80px;height:80px;margin:-40px}.bld .cg{padding:0 6vw!important}
+.rv .rvg{grid-template-columns:1fr 1fr;gap:6px}.rv .big{aspect-ratio:4/3;grid-row:auto}.rv .big b{left:6vw;bottom:20px;gap:14px;font-size:22px}.rv .big i{width:68px;height:68px}.rv .v:not(.big) b{left:12px;right:8px;bottom:12px;gap:9px;font-size:15px;line-height:1.15}.rv .v:not(.big) i{width:34px;height:34px}.rv .v:not(.big) i:after{width:10px;height:12px}}
+@media(max-width:760px){.top .r a,.ct .cg a{position:relative}.top .r a:after,.ct .cg a:after{content:"";position:absolute;inset:-12px -8px}}
+@media(max-width:760px){.rl{padding:0;place-items:end stretch}.rl aside{width:auto;height:92svh;padding:28px 6vw 40px}.rl .x{top:0;margin:-6px -2vw 0 0;width:44px;height:44px;background:rgba(255,255,255,.9)}.rl .rg{columns:1}}
 </style></head><body class="c2 c5 b6 t3 k" data-buy="d">
 <header class="top" id="top">
  <a href="#"><img class="lw" src="logo-w.png" alt="Натуральные линии"><img class="lk" src="logo-k.png" alt=""></a>
- <nav><a href="#m">Панели</a><a href="#calc">Калькулятор</a><a href="#why">Почему солома</a><a href="#qa">Вопросы</a><a href="#steps">Как строим</a><a href="./">Штукатурка и краска</a><a href="#contacts">Контакты</a></nav>
+ <nav><a href="#m">Панели</a><a href="#calc">Калькулятор</a><a href="#contacts">Доставка</a></nav>
  <div class="r"><a href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener">Магазин</a><a href="tel:+79265196713">+7 926 519-67-13</a></div>
 </header>
 <section class="hero" id="hero">
- <picture><source media="(max-width:760px)" srcset="s-hero-m.jpg"><img id="ph" src="s-hero.jpg" alt="Стены дома собраны из соломенных панелей"></picture>
+ <img id="ph" src="s-hero.webp" width="2688" height="1792" fetchpriority="high" alt="Стена дома из соломенных панелей в деревянном каркасе"><img id="hf" src="s-hero-in.webp" alt="" hidden><canvas id="hw" aria-hidden="true"></canvas>
  <h1 class="cap">Соломенные панели.<br> Тёплые. Натуральные.</h1>
- <p class="cg h">Компьютерная графика. <button type="button" data-real="r-11">Реальные фото</button></p>
 </section>
 <section class="goods" id="m">
-<article class="g" id="panel" style="background:#bdab9d"><div class="im"><button class="ar l" aria-label="Назад"></button><button class="ar r" aria-label="Дальше"></button><div class="trk"><span class="sl"><img src="s-panel.jpg" alt="Соломенная панель в деревянном каркасе"></span><span class="sl"><img src="s-close.jpg" alt="Прессованная солома в каркасе вблизи"></span><span class="sl"><img src="s-cut.jpg" alt="Панель с окном, часть уже под глиняной штукатуркой"></span></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-1">Реальные фото</button></p></div><div class="t"><h2>Панель</h2><p class="what">Деревянный каркас, плотно набитый соломой. Держит дом и сразу его утепляет.</p><div class="act"><a class="btn" href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener"><span class="bl">Купить</span><span class="bk"></span><span class="bz"> от </span><span class="bp">13 750 ₽</span></a><a class="more" data-spec="panel">Характеристики</a></div><p class="help">Внутри дома панели закрывают <a href="./">глиняной штукатуркой</a>. Она защищает солому и держит влажность в доме.</p></div></article>
-<article class="g" id="kit" style="background:#c4b2a6"><div class="im"><button class="ar l" aria-label="Назад"></button><button class="ar r" aria-label="Дальше"></button><div class="trk"><span class="sl"><img src="s-kit.jpg" alt="Макет дома из соломенных панелей"></span><span class="sl"><img src="s-site.jpg" alt="Стены дома собраны из соломенных панелей"></span></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-11">Реальные фото</button></p></div><div class="t"><h2>Домокомплект</h2><p class="what">Все панели на ваш дом, сделанные по проекту. На участке их собирают в закрытый тёплый контур за 7–10 дней.</p><div class="act"><a class="btn" href="tel:+79265196713"><span class="bl">Позвонить</span><span class="bk"></span><span class="bz"> и </span><span class="bp">рассчитать</span></a><a class="more" data-spec="kit">Характеристики</a></div></div></article>
+<article class="g" id="panel"><div class="im" style="background:#bdab9d"><button class="ar l" aria-label="Назад"></button><button class="ar r" aria-label="Дальше"></button><div class="trk"><span class="sl ob"><img src="s-panel.webp" alt="Соломенная панель в деревянном каркасе"></span><span class="sl"><img src="s-close.jpg" alt="Прессованная солома в каркасе вблизи"></span><span class="sl"><img src="s-cut.jpg" alt="Панель с окном, часть уже под глиняной штукатуркой"></span></div></div><div class="t"><h2>Панель</h2><p class="what">Деревянный каркас, плотно набитый соломой. Держит дом и сразу его утепляет.</p><div class="act"><a class="btn" href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener"><span class="bl">Купить</span><span class="bk"></span><span class="bz"> от </span><span class="bp">13 750 ₽</span></a><a class="more" data-spec="panel">Характеристики</a></div><p class="help">Внутри дома можно закрыть <a href="./">глиняной штукатуркой</a>. Она защитит солому.</p></div></article>
+<article class="g" id="kit"><div class="im" style="background:#bdab9d"><button class="ar l" aria-label="Назад"></button><button class="ar r" aria-label="Дальше"></button><div class="trk"><span class="sl ob"><img src="s-kit.webp" alt="Макет дома из соломенных панелей"></span><span class="sl"><img src="s-site.jpg" alt="Стены дома собраны из соломенных панелей"></span></div></div><div class="t"><h2>Домокомплект</h2><p class="what">Все панели на ваш дом, сделанные по проекту. На участке их собирают в закрытый тёплый контур за 7–10 дней.</p><div class="act"><a class="btn" href="tel:+79265196713"><span class="bl">Позвонить</span><span class="bk"></span><span class="bz"> и </span><span class="bp">рассчитать</span></a><a class="more" data-spec="kit">Характеристики</a></div></div></article>
 </section>
 <section class="calc" id="calc">
- <p class="cq"><b>Калькулятор.</b> Дом <label class="ca"><input id="ca" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" maxlength="4" value="10" placeholder="10" aria-label="Длина дома в метрах"></label> на&nbsp;<label class="ca"><input id="cb" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" maxlength="4" value="8" placeholder="8" aria-label="Ширина дома в метрах"> м</label>, панели по&nbsp;<button type="button" class="ch" id="cw" aria-haspopup="listbox" aria-expanded="false" aria-label="Ширина панели">800 мм</button> в&nbsp;ширину.</p>
- <p class="cr" id="cr" aria-live="polite"></p>
- <p class="nt">Наружные стены, один этаж высотой 3 м, без вычета окон и дверей. Точное количество посчитаем по проекту.</p>
+ <p class="cq"><b>Калькулятор.</b> Стены <label class="ca"><input id="ca" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" maxlength="5" value="100" placeholder="100" aria-label="Площадь стен в квадратных метрах"> м²,</label> панели <span class="nw">по <button type="button" class="ch" id="cw" aria-haspopup="listbox" aria-expanded="false" aria-label="Ширина панели">800 мм</button></span> в&nbsp;ширину.</p>
+ <div class="cr" id="cr" aria-live="polite"></div>
+ <p class="nt">Считайте без окон и дверей.</p>
  <div class="pop" id="pop" role="listbox"></div>
 </section>
-<section class="story" id="why"><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-facade.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-3">Реальные фото</button></p></div><p><b>Тепло.</b> Стена 400 мм держит тепло как деревянная толщиной в метр. Щелей между панелями нет, и дом легко протопить печью.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-gable.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-gable">Реальные фото</button></p></div><p><b>Быстро.</b> Домокомплект делаем в среднем три недели. Собирают его без грязи и лишней техники, можно даже зимой.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-room.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-9">Реальные фото</button></p></div><p><b>Тихо.</b> Солома рассеивает звук, глина его гасит. Отдельная звукоизоляция не нужна.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-clay.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-9">Реальные фото</button></p></div><p><b>И натурально.</b> Дерево, солома и глина. Стены дышат, влажность в комнатах около 50% в любое время года.</p></div></section>
-<section class="qa" id="qa"><h2>Дом из соломы. <span>Серьёзно?</span></h2><dl><div><dt>Не сгорит?</dt><dd>Солома спрессована так плотно, что внутри нет воздуха. Она обугливается, но не горит. Под штукатуркой стена в испытаниях в США держала огонь почти два часа.</dd></div><div><dt>А мыши?</dt><dd>Панели плотные и точно подогнаны, пустот и щелей в стене нет. Мышам там негде завестись.</dd></div><div><dt>Не сгниёт?</dt><dd>Стена дышит и отдаёт влагу. Сырость внутри не копится, грибку не на чем расти.</dd></div><div><dt>Выдержит?</dt><dd>В Канаде соломенную стену под штукатуркой нагрузили восемью тоннами. Видимых повреждений не было.</dd></div><div><dt>Сколько простоит?</dt><dd>В Америке и Европе такие дома стоят уже больше ста лет.</dd></div><div><dt>Дорогой фундамент?</dt><dd>Не нужен. И фасад подойдёт почти любой: доска, штукатурка, планкен.</dd></div></dl></section>
-<section class="bld" id="steps"><div class="sp"><h2>Как построить дом.</h2> <button type="button" data-s="0">Проект</button>, <button type="button" data-s="1">производство</button>, <button type="button" data-s="2">доставка</button>, <button type="button" data-s="3">сборка</button>, <span class="nb"><button type="button" data-s="4">готовый дом</button>.</span></div><canvas id="bc" width="1536" height="1024" role="img" aria-label="Дом собирают из соломенных панелей: участок, фундамент, панели, стены, готовый дом"></canvas><div class="ft2"><p id="bt"></p><button type="button" id="vo">Посмотреть цех</button></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-11">Реальные фото</button></p></section>
-<div class="vd" id="vd" role="dialog" aria-label="Видео из цеха"><div></div><button type="button">Закрыть</button></div>
+<section class="story" id="why"><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-facade.jpg)"></div></div><p><b>Тепло.</b> Стена 400 мм держит тепло как деревянная толщиной в метр. Щелей между панелями нет, и дом легко протопить печью.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-gable.jpg)"></div></div><p><b>Быстро.</b> Домокомплект делаем в среднем три недели. Собирают его без грязи и лишней техники, можно даже зимой.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-strong.jpg)"></div></div><p><b>Прочно.</b> Панели жёстче обычного каркаса. Стены не вибрируют, поэтому отделка внутри служит дольше.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-room.jpg)"></div></div><p><b>Тихо.</b> Солома рассеивает звук, глина его гасит. Отдельная звукоизоляция не нужна.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-clay.jpg)"></div></div><p><b>И натурально.</b> Дерево, солома и глина. Стены дышат, влажность в комнатах около 50% в любое время года.</p></div></section>
+<section class="bld" id="steps"><h2>Как будет строиться ваш дом.</h2><div class="bw"><canvas id="bc" width="2304" height="1812" role="img" aria-label="Дом из соломенных панелей строится: чертёж на участке, фундамент, доставка, сборка стен, готовый дом"></canvas><div class="bs"><button type="button" data-s="0"><span>Проект</span></button><button type="button" data-s="1"><span>Производство</span></button><button type="button" data-s="2"><span>Доставка</span></button><button type="button" data-s="3"><span>Сборка</span></button><button type="button" data-s="4"><span>Готовый дом</span></button></div><i class="pz"></i><p id="bt"></p><div class="ct3"><button type="button" class="ar l" aria-label="Назад"></button><button type="button" class="pp" aria-label="Пауза"></button><button type="button" class="ar r" aria-label="Дальше"></button></div></div><p class="cg">Компьютерная графика. Реальные работы ниже.</p></section>
+<section class="rv" id="real"><h2>Наши работы. <span>Фото и&nbsp;видео.</span></h2><div class="rvg"><a class="v big" data-v="CksY1nxSCWQ" href="https://www.youtube.com/watch?v=CksY1nxSCWQ" target="_blank" rel="noopener" aria-label="Смотреть видео: Как делают панели"><img src="r-film.jpg" alt="Каркас панели собирают в цехе" loading="lazy"><b><i></i>Как делают панели</b></a><button type="button" data-real="r-11"><img src="r-11.jpg" alt="Стены дома собирают из панелей" loading="lazy"></button><button type="button" data-real="r-3"><img src="r-3.jpg" alt="Фасад из панелей до отделки" loading="lazy"></button><button type="button" data-real="r-1"><img src="r-1.jpg" alt="Панели на участке" loading="lazy"></button><button type="button" data-real="r-5"><img src="r-5.jpg" alt="Прессованная солома в каркасе" loading="lazy"></button><button type="button" data-real="r-9"><img src="r-9.jpg" alt="Панель с окном, часть уже под глиняной штукатуркой" loading="lazy"></button></div><div class="rvg rvm" id="rvm" hidden><a class="v" data-v="ygD4OwanWAQ" href="https://www.youtube.com/watch?v=ygD4OwanWAQ" target="_blank" rel="noopener" aria-label="Смотреть видео: Купольный дом из соломы"><img src="r-dome.jpg" alt="Хозяева показывают комнату в доме из соломы" loading="lazy"><b><i></i>Купольный дом из соломы</b></a><a class="v up" data-v="dyEoJJG7lko" href="https://www.youtube.com/watch?v=dyEoJJG7lko" target="_blank" rel="noopener" aria-label="Смотреть видео: Как горит солома"><img src="r-fire.jpg" alt="Мастер поджигает солому на снегу" loading="lazy"><b><i></i>Как горит солома</b></a><a class="v up" data-v="H1P2DadhBMw" href="https://www.youtube.com/watch?v=H1P2DadhBMw" target="_blank" rel="noopener" aria-label="Смотреть видео: Кот проверяет солому"><img src="r-cat.jpg" alt="Чёрный кот сидит на соломе в каркасе панели" loading="lazy"><b><i></i>Кот проверяет солому</b></a><a class="v" data-v="2ZmCwN4tnwc" href="https://www.youtube.com/watch?v=2ZmCwN4tnwc" target="_blank" rel="noopener" aria-label="Смотреть видео: Дом из экоматериалов"><img src="r-eco.jpg" alt="Разговор у стены из слоёв глины" loading="lazy"><b><i></i>Дом из экоматериалов</b></a><button type="button" data-real="r-2"><img src="r-2.jpg" alt="Небольшой дом под крышей" loading="lazy"></button><button type="button" data-real="r-7"><img src="r-7.jpg" alt="Первые панели стоят на участке" loading="lazy"></button></div><button type="button" class="mr" aria-expanded="false" aria-controls="rvm">Смотреть ещё</button></section>
+<div class="vd" id="vd" role="dialog" aria-label="Видео из цеха"><div></div><button type="button">Закрыть</button><a href="https://www.youtube.com/watch?v=CksY1nxSCWQ" target="_blank" rel="noopener">Открыть на YouTube</a></div>
 <div class="dr" id="dr"><aside><div class="pic" id="drim"><a class="btn dbtn" id="drb" target="_blank" rel="noopener"></a></div><div class="bd"><div id="drbd"></div><div class="buy"></div></div><span class="x" id="drx">Закрыть</span></aside></div>
-<div class="rl" id="rl" role="dialog" aria-modal="true" aria-label="Реальные фотографии"><aside tabindex="-1"><button type="button" class="x" aria-label="Закрыть"></button><p class="rh"><b>Реальные фотографии.</b></p><div class="rg"><figure id="r-11"><img src="r-11.jpg" alt="Стены дома собирают из панелей" loading="lazy"><figcaption>Стены дома собирают из панелей</figcaption></figure><figure id="r-5"><img src="r-5.jpg" alt="Прессованная солома в каркасе" loading="lazy"><figcaption>Прессованная солома в каркасе</figcaption></figure><figure id="r-9"><img src="r-9.jpg" alt="Образец стены: солома, глина, белая штукатурка" loading="lazy"><figcaption>Образец стены: солома, глина, белая штукатурка</figcaption></figure><figure id="r-3"><img src="r-3.jpg" alt="Фасад из панелей до отделки" loading="lazy"><figcaption>Фасад из панелей до отделки</figcaption></figure><figure id="r-gable"><img src="r-gable.jpg" alt="Фронтон из панелей" loading="lazy"><figcaption>Фронтон из панелей</figcaption></figure><figure id="r-1"><img src="r-1.jpg" alt="Панели на участке" loading="lazy"><figcaption>Панели на участке</figcaption></figure><figure id="r-7"><img src="r-7.jpg" alt="Первые панели стоят" loading="lazy"><figcaption>Первые панели стоят</figcaption></figure><figure id="r-2"><img src="r-2.jpg" alt="Небольшой дом под крышей" loading="lazy"><figcaption>Небольшой дом под крышей</figcaption></figure></div></aside></div>
+<div class="rl" id="rl" role="dialog" aria-modal="true" aria-label="Наши работы"><aside tabindex="-1"><button type="button" class="x" aria-label="Закрыть"></button><p class="rh"><b>Наши работы.</b></p><div class="rg"><figure id="r-11"><img src="r-11.jpg" alt="Стены дома собирают из панелей" loading="lazy"><figcaption>Стены дома собирают из панелей</figcaption></figure><figure id="r-5"><img src="r-5.jpg" alt="Прессованная солома в каркасе" loading="lazy"><figcaption>Прессованная солома в каркасе</figcaption></figure><figure id="r-9"><img src="r-9.jpg" alt="Образец стены: солома, глина, белая штукатурка" loading="lazy"><figcaption>Образец стены: солома, глина, белая штукатурка</figcaption></figure><figure id="r-3"><img src="r-3.jpg" alt="Фасад из панелей до отделки" loading="lazy"><figcaption>Фасад из панелей до отделки</figcaption></figure><figure id="r-gable"><img src="r-gable.jpg" alt="Фронтон из панелей" loading="lazy"><figcaption>Фронтон из панелей</figcaption></figure><figure id="r-1"><img src="r-1.jpg" alt="Панели на участке" loading="lazy"><figcaption>Панели на участке</figcaption></figure><figure id="r-7"><img src="r-7.jpg" alt="Первые панели стоят" loading="lazy"><figcaption>Первые панели стоят</figcaption></figure><figure id="r-2"><img src="r-2.jpg" alt="Небольшой дом под крышей" loading="lazy"><figcaption>Небольшой дом под крышей</figcaption></figure></div></aside></div>
+<section class="qa" id="qa"><h2>Частые вопросы.</h2><dl><div><dt>Не сгорит?</dt><dd>Плотно спрессованная солома обугливается, но не горит. Под штукатуркой стена в испытаниях в США держала огонь почти два часа.</dd></div><div><dt>А мыши?</dt><dd>Панели плотные и точно подогнаны, пустот и щелей в стене нет. Мышам там негде завестись.</dd></div><div><dt>Не сгниёт?</dt><dd>Стена дышит и отдаёт влагу. Сырость внутри не копится, грибку не на чем расти.</dd></div><div><dt>Выдержит?</dt><dd>В Канаде соломенную стену под штукатуркой нагрузили восемью тоннами. Видимых повреждений не было.</dd></div><div><dt>Сколько простоит?</dt><dd>В Америке и Европе такие дома стоят уже больше ста лет.</dd></div><div><dt>Дорогой фундамент?</dt><dd>Не нужен. И фасад подойдёт почти любой: доска, штукатурка, планкен.</dd></div></dl></section>
 <section class="ms" id="about">
  <div class="mi">
   <img class="fl" src="birds.svg" alt="">
@@ -503,17 +498,17 @@ body #kit .btn .bz,body #kit .btn .bp{display:none!important}}
  </div>
  <div class="mp" id="mp" data-w="https://yandex.ru/map-widget/v1/?ll=37.3832%2C54.9217&z=14&pt=37.3832%2C54.9217%2Cpm2dgl&scroll=false&lang=ru_RU"><img src="map.jpg" alt="Карта: Серпухов, ул. Пролетарская, 108"><i></i><a href="https://yandex.ru/maps/?text=%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2%2C%20%D1%83%D0%BB.%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2C%20108" target="_blank" rel="noopener">Построить маршрут</a><small>© Яндекс Карты</small></div>
 </section>
-<footer class="ft"><img src="logo-k.png" alt="Натуральные линии"><span>© Натуральные линии, <span id="yr">2026</span></span><a href="./">Штукатурка и краска</a><script>document.getElementById('yr').textContent=new Date().getFullYear()</script></footer>
+<footer class="ft"><img src="logo-k.png" alt="Натуральные линии"><span>© Натуральные линии, <span id="yr">2026</span></span><script>document.getElementById('yr').textContent=new Date().getFullYear()</script></footer>
 <script>
 const T=document.getElementById('top'),H=document.getElementById('hero');let last=scrollY;
-addEventListener('scroll',()=>{const y=scrollY,past=y>H.offsetHeight-80;T.classList.toggle('solid',past);
- if(past&&y>last+2)T.classList.add('away');if(y<last-2||!past)T.classList.remove('away');last=y},{passive:true});
+addEventListener('scroll',()=>{const y=scrollY,c=T.classList; // white letters only where they were drawn to be read: at the very top of the picture
+ if(y<=24)c.remove('solid','away');else if(y>last||!c.contains('solid')&&!c.contains('away'))c.add('away');else if(y<last-2){c.add('solid');c.remove('away')}last=y},{passive:true});
 const SP={"panel": {"n": "Панель", "k": "Соломенная панель, СПМСД", "u": "", "lead": "Самонесущая каркасная панель с утеплителем из прессованной соломы. Из таких панелей собирают стены дома для круглогодичной жизни. Дорогой фундамент под них не нужен, фасад подойдёт почти любой.", "s": [["Характеристики", [["Толщина", "400 мм"], ["Высота", "3000 мм"], ["Ширина", "от 400 до 1000 мм"], ["Каркас", "дерево"], ["Утеплитель", "прессованная солома"], ["Плотность соломы", "120–140 кг/м³"]]], ["Цена по ширине", [["400 мм", "13 750 ₽, это 11 458 ₽ за м²"], ["600 мм", "17 442 ₽, это 9 690 ₽ за м²"], ["700 мм", "20 377 ₽, это 9 703 ₽ за м²"], ["800 мм", "22 266 ₽, это 9 278 ₽ за м²"], ["900 мм", "24 380 ₽, это 9 030 ₽ за м²"], ["1000 мм", "26 270 ₽, это 8 757 ₽ за м²"]]]], "props": ["Жёстче обычного каркаса, стены не вибрируют", "Нет мостиков холода и щелей между панелями", "Хорошо глушит звук, особенно вместе с глиной", "Не копит конденсат, стена дышит", "В плотных стенах не заводятся мыши"], "note": "Внутри солому закрывают глиняной штукатуркой. Она добавляет огнестойкости и защищает стену на долгие годы."}, "kit": {"n": "Домокомплект", "k": "Панели на весь дом по вашему проекту", "u": "", "lead": "Полностью закрытый тёплый контур дома. Панели делают на производстве по проекту, на участке их остаётся только собрать.", "s": [["Характеристики", [["Производство", "в среднем 3 недели"], ["Сборка", "7–10 дней"], ["Когда собирать", "в любое время года"], ["Кто собирает", "наша бригада, ваша или вы сами"], ["Проект", "с архитектурной и инженерной экспертизой"], ["Гарантия", "на дефекты производства и перевозки"]]]], "props": ["На участке почти нет шума, грязи и пыли", "Нужен минимум техники", "После установки окон и двери дом герметичен", "Подходит для круглогодичного проживания"], "note": "Цена зависит от проекта. Позвоните, и мы рассчитаем количество панелей."}};
 const D=document.getElementById('dr'),A=D.querySelector('aside'),I=document.getElementById('drim'),B=document.getElementById('drb');
 const dl=r=>'<dl>'+r.map(x=>'<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>').join('')+'</dl>';
 document.addEventListener('click',e=>{const a=e.target.closest('[data-spec]');
- if(a){const s=SP[a.dataset.spec],g=a.closest('.g'),b=g.querySelector('.btn'),bg=getComputedStyle(g).backgroundColor;
-  A.style.background=bg;A.style.setProperty('--bg',bg);I.style.setProperty('--px',a.dataset.spec==='panel'?'33%':'50%');I.style.backgroundImage='url('+g.querySelector('.trk img').getAttribute('src')+')';
+ if(a){const s=SP[a.dataset.spec],g=a.closest('.g'),b=g.querySelector('.btn'),bg=getComputedStyle(g.querySelector('.im')).backgroundColor;
+  A.style.background=bg;A.style.setProperty('--bg',bg);I.style.backgroundImage='url('+g.querySelector('.trk img').getAttribute('src')+')';
   B.innerHTML=b.innerHTML;B.href=b.href;B.target=b.target;
   D.querySelector('.buy').innerHTML='<a href="'+b.href+'"'+(b.target?' target="_blank" rel="noopener"':'')+'>'+b.querySelector('.bl').textContent+'</a>';
   document.getElementById('drbd').innerHTML='<small>'+s.k+'</small><p class="jl"><b>'+s.n+'</b> '+s.lead+'</p>'+s.s.map(x=>'<h4>'+x[0]+'</h4>'+dl(x[1])).join('')+'<h4>Свойства</h4><ul>'+s.props.map(x=>'<li>'+x+'</li>').join('')+'</ul><h4>Важно</h4><p>'+s.note+'</p>';
@@ -525,60 +520,109 @@ const shut=()=>{if(!Z.classList.contains('on'))return;Z.classList.remove('on');d
 document.addEventListener('click',e=>{const b=e.target.closest('[data-real]');if(b){from=b;Z.classList.add('on');document.documentElement.style.overflow='hidden';A.focus({preventScroll:true});
  const f=document.getElementById(b.dataset.real),im=[...Z.querySelectorAll('img')];im.forEach(i=>i.loading='eager');Promise.all(im.map(i=>i.decode().catch(()=>0))).then(()=>{A.scrollTop=0;const y=f.getBoundingClientRect().bottom-A.getBoundingClientRect().bottom;if(y>0)A.scrollTop=y+32})}
  else if(e.target===Z||e.target.closest('.rl .x'))shut()});addEventListener('keydown',e=>{if(e.key==='Escape')shut()})}
-document.querySelectorAll('.g').forEach(g=>{const t=g.querySelector('.trk'),n=t.children.length,L=g.querySelector('.ar.l'),R=g.querySelector('.ar.r');
- const at=()=>Math.round(t.scrollLeft/t.clientWidth),to=i=>t.scrollTo({left:Math.max(0,Math.min(n-1,i))*t.clientWidth});
- const cg=g.querySelector('.cg'),up=()=>{cg.classList.toggle('off',at()>0);L.hidden=at()==0;R.hidden=at()==n-1};L.onclick=()=>to(at()-1);R.onclick=()=>to(at()+1);t.addEventListener('scroll',up,{passive:true});up();
- let x0=null,i0=0;t.ondragstart=()=>false;
- t.addEventListener('pointerdown',e=>{if(e.pointerType=='mouse'){x0=e.clientX;i0=at();t.style.scrollSnapType='none';t.style.scrollBehavior='auto'}});
- addEventListener('pointermove',e=>{if(x0!==null)t.scrollLeft=i0*t.clientWidth-(e.clientX-x0)});
- addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;t.style.scrollBehavior='smooth';to(i0+(dx<-40?1:dx>40?-1:0));setTimeout(()=>t.style.scrollSnapType='',450)})});
-{const S=document.getElementById('steps'),K=document.getElementById('bc'),X=K.getContext('2d'),TX=["Архитекторы рисуют дом под вас и&nbsp;ваш участок.", "В&nbsp;среднем три недели делаем панели.", "Привозим на&nbsp;участок весь домокомплект.", "Панель за&nbsp;панелью, 7⁠–⁠10&nbsp;дней. Можно даже зимой.", "Тепло зимой и&nbsp;прохладно летом."],G=[...S.querySelectorAll('[data-s]')],TT=document.getElementById('bt');
-const AT=[0,2.6,5.6,9,14.8],RS=20.5,END=21.8,M=[0,1,2,3,4].map(i=>{const m=new Image();m.src='h'+i+'.webp';return m});
-// panels are cut along the real studs of one photo, so nothing in the house ever changes
-const cut=(xs,top,bot)=>xs.slice(1).map((b,i)=>[xs[i],b].map(([t,o])=>[[t,top(t)],[o,bot(o)]]));
-const lin=(a,b,c,d)=>x=>b+(d-b)*(x-a)/(c-a);
-const LW=cut([[374,370],[409,409],[432,432],[459,459],[489,489],[524,524],[565,565],[611,611],[661,661],[725,725],[798,798],[890,890],[999,999],[1090,1101]],lin(377,369,1089,45),lin(370,659,1100,863));
-const RW=cut([[1090,1101],[1164,1169],[1219,1225],[1291,1295],[1336,1343],[1373,1378],[1423,1427],[1452,1455],[1481,1484]],lin(1089,45,1478,449),lin(1100,863,1482,610));
-const PN=[...LW,...RW],DROP=.5,GAP=(AT[4]-AT[3]-1.1-DROP)/(PN.length-1);
-const BX=[[[425,575],[738,575],[738,634],[640,682],[425,682]],[[750,556],[1026,556],[1026,611],[926,625],[750,607]],[[706,640],[1010,610],[1224,628],[1224,802],[706,802]],[[1168,568],[1434,568],[1434,626],[1334,642],[1168,623]]];
-const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>1-Math.pow(1-x,3),buf=document.createElement('canvas');buf.width=1536;buf.height=1024;const Y=buf.getContext('2d');
-const wipe=(m,k)=>{if(k<=0)return;if(k>=1){X.drawImage(m,0,0);return}const e=-120+k*1776;Y.globalCompositeOperation='copy';Y.drawImage(m,0,0);Y.globalCompositeOperation='destination-in';const g=Y.createLinearGradient(e,0,e+120,0);g.addColorStop(0,'#000');g.addColorStop(1,'transparent');Y.fillStyle=g;Y.fillRect(0,0,1536,1024);X.drawImage(buf,0,0)};
-const draw=t=>{X.globalAlpha=1;X.drawImage(M[0],0,0);wipe(M[1],cl((t-AT[1])/1.1));
- BX.forEach((b,i)=>{const a=ez(cl((t-AT[2]-i*.28)/.5)),z=1-cl((t-AT[3]-(i+1)*1)/.35);if(a*z<=0)return;X.globalAlpha=Math.min(1,a*1.6)*z;X.save();X.translate(0,-(1-a)*46);X.beginPath();b.forEach((q,j)=>j?X.lineTo(q[0],q[1]):X.moveTo(q[0],q[1]));X.clip();X.drawImage(M[2],0,0);X.restore()});
- PN.forEach((q,i)=>{const k=cl((t-AT[3]-.2-i*GAP)/DROP);if(k<=0)return;const [[a,d],[b,c]]=q;X.save();X.globalAlpha=cl(k*3);X.translate(0,-70*(1-ez(k)));X.beginPath();X.moveTo(a[0]-.6,a[1]);X.lineTo(b[0]+.6,b[1]);X.lineTo(c[0]+.6,c[1]);X.lineTo(d[0]-.6,d[1]);X.closePath();X.clip();X.drawImage(M[3],0,0);X.restore()});
- X.globalAlpha=1;wipe(M[4],cl((t-AT[4])/1.4));wipe(M[0],cl((t-RS)/1.3))};
-// it builds itself in a loop; pointing at a word keeps that stage, holding the picture freezes it
-let t=0,prev=0,cur=-1,seen=false,held=false,stay=-1,tm=0;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const last=i=>(i<4?AT[i+1]:RS)-.02,stage=()=>{let c=0;if(t<RS)AT.forEach((a,i)=>{if(t>=a)c=i});return c};
-const show=()=>{draw(t);const c=stage();if(c!==cur){cur=c;TT.innerHTML=TX[c];G.forEach((g,i)=>g.classList.toggle('on',i===c))}};
-const tick=n=>{const d=Math.min(.1,(n-prev)/1000);prev=n;
- if(seen&&!held&&!document.getElementById('vd').classList.contains('on')){let x=t+d;if(stay>=0)x=Math.max(t,Math.min(x,last(stay)));if(x>=END)x=0;if(x!==t){t=x;show()}}
+document.querySelectorAll('.g').forEach(g=>{const t=g.querySelector('.trk'),S=[...t.children],n=S.length,L=g.querySelector('.ar.l'),R=g.querySelector('.ar.r'); // p: which slide is in front, a fraction while it moves; the first one starts out of sight and drives in
+ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let p=calm?0:-1,to=0,busy=false,prev=0,x0=null,p0=0,moved=0;
+ const put=()=>{S.forEach((s,i)=>{const d=i-p,m=s.firstElementChild;s.classList.toggle('on',Math.abs(d)<.999);
+   if(s.classList.contains('ob')){const a=Math.abs(d);m.style.transform='translate3d('+-82*a+'%,'+-9*a+'%,0) scale('+(1-.42*a)+')'}else m.style.transform='translate3d('+100*d+'%,0,0)'});L.hidden=to<=0;R.hidden=to>=n-1};
+ const step=q=>{const d=Math.min(.04,(q-prev)/1000);prev=q;p+=(to-p)*(1-Math.exp(-d*(calm?99:7.5)));if(Math.abs(to-p)<.0008)p=to;put();if(p!==to&&x0===null)requestAnimationFrame(step);else busy=false};
+ const run=()=>{if(!busy){busy=true;prev=performance.now();requestAnimationFrame(step)}},go=i=>{to=Math.max(0,Math.min(n-1,i));put();run()};
+ L.onclick=()=>go(to-1);R.onclick=()=>go(to+1);t.ondragstart=()=>false;
+ t.addEventListener('pointerdown',e=>{if(e.button)return;x0=e.clientX;p0=p;t.setPointerCapture(e.pointerId)});
+ t.addEventListener('pointermove',e=>{if(x0===null)return;moved=e.clientX-x0;p=Math.max(-.12,Math.min(n-1+.12,p0-moved/t.clientWidth));put()});
+ const up=()=>{if(x0===null)return;x0=null;go(Math.round(p0)+(moved<-40?1:moved>40?-1:0));moved=0};t.addEventListener('pointerup',up);t.addEventListener('pointercancel',up);
+ put();if(p<0)new IntersectionObserver((v,o)=>{if(v[0].isIntersecting){o.disconnect();run()}},{threshold:.4}).observe(g.querySelector('.im'))});
+{// the same wall twice: bare panels, and whole boards that stand up over them one after another; no line and nothing see-through
+const H=document.getElementById('hero'),P=document.getElementById('ph'),C=document.getElementById('hw'),F=document.getElementById('hf'),X=C.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,A=60,B=1536,TOP=298.857,HT=506.286,N=23.2,Z=150,HOLE=[927,313,170,409.5],L=[]; // N: a board, Z: how many of them are still on the way up, HOLE: the window, the same in both pictures
+for(let v=A;v<B-1;v+=N)L.push({a:v,b:Math.min(B,v+N),y:0});
+let s=1,ox=0,q=1,x=B+Z,to=null,t0=0,prev=0,busy=false;
+const rest=()=>innerWidth>760?1190:800,ez=v=>(v=Math.max(0,Math.min(1,v)),v*v*(3-2*v)),aim=l=>ez(((l.a+l.b)/2-x)/Z+.5);
+const draw=()=>{const w=C.width,h=C.height,k=F.naturalWidth/w,px=v=>Math.round((v-A)*q);X.clearRect(0,0,w,h);
+ const bit=l=>{const a=px(l.a),b=px(l.b),t=Math.round(h*(1-l.y));if(t<h)X.drawImage(F,a*k,t*k,(b-a)*k,(h-t)*k,a,t,b-a,h-t)};
+ let i=L.length;while(i&&L[i-1].y>.999)i--;const full=i<L.length?px(L[i].a):w;
+ X.save();X.shadowColor='rgba(24,14,6,.6)';X.shadowBlur=9*q;X.shadowOffsetX=-2*q;for(let j=Math.min(i,L.length-1);j>=0;j--)if(L[j].y>.001)bit(L[j]);X.restore();
+ if(full<w)X.drawImage(F,full*k,0,(w-full)*k,h*k,full,0,w-full,h);for(let j=0;j<i;j++)bit(L[j]);
+ X.clearRect(Math.round((HOLE[0]-A)*q),Math.round((HOLE[1]-TOP)*q),Math.round(HOLE[2]*q),Math.round(HOLE[3]*q))};
+const fit=()=>{const w=H.clientWidth,h=H.clientHeight,o=getComputedStyle(P).objectPosition.split(' ').map(v=>parseFloat(v)/100);s=Math.max(w/1536,h/1024);ox=(w-1536*s)*o[0];const oy=(h-1024*s)*o[1];
+ q=Math.min(1.75,s*Math.min(2,devicePixelRatio||1));C.width=Math.round((B-A)*q);C.height=Math.round(HT*q);C.style.cssText='left:'+(ox+A*s)+'px;top:'+(oy+TOP*s)+'px;width:'+(B-A)*s+'px;height:'+HT*s+'px';draw()};
+const set=()=>{L.forEach(l=>l.y=aim(l));draw()},run=()=>{if(!busy){busy=true;prev=performance.now();requestAnimationFrame(step)}};
+const step=n=>{const d=Math.min(.05,(n-prev)/1000);prev=n;let live=false;
+ if(to===null){const k=Math.min(1,Math.max(0,(n-t0-900)/2100));x=B+Z+(rest()-B-Z)*ez(k);live=k<1;if(!live)to=rest()}else x=to;
+ for(const l of L){const g=aim(l);l.y+=(g-l.y)*(1-Math.exp(-d*(calm?99:11)));if(Math.abs(g-l.y)<.002)l.y=g;else live=true}
+ draw();if(live)requestAnimationFrame(step);else busy=false};
+const go=v=>{to=v;run()},at=e=>{const r=H.getBoundingClientRect(),l=Math.max(A,-ox/s),m=Math.min(B,(r.width-ox)/s),k=Math.max(0,Math.min(1,((e.clientX-r.left-ox)/s-l)/(m-l)));go(l-Z/2+k*(m-l+Z))}; // from edge to edge of what is seen: all boards up at the left, none at the right
+let own=false,f=null;const put=e=>{own=true;at(e)},far=e=>[Math.abs(e.clientX-f.x),Math.abs(e.clientY-f.y)]; // the wall stays where the visitor left it; a finger that scrolls the page does not move it
+H.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')put(e);else f={x:e.clientX,y:e.clientY,on:false}});
+H.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')return put(e);if(!f)return;const[a,b]=far(e);if(f.on||a>8&&a>b){f.on=true;put(e)}});
+H.addEventListener('pointerup',e=>{if(f&&!f.on&&Math.max(...far(e))<9)put(e);f=null});H.addEventListener('pointercancel',()=>f=null);
+addEventListener('resize',()=>{if(to!==null&&!own&&!busy)x=to=rest();fit();if(!busy)set()});
+F.decode().catch(()=>0).then(()=>{fit();H.classList.add('go');if(calm){x=to=rest();set()}else{t0=performance.now();run()}});window.__hero=v=>{x=to=v;set()};window.__edge=()=>{const l=L.filter(l=>l.y>.5)[0];return Math.round(ox+(l?l.a:B)*s)}}
+{const S=document.getElementById('steps'),K=document.getElementById('bc'),X=K.getContext('2d'),TT=document.getElementById('bt'),BW=S.querySelector('.bw'),PP=S.querySelector('.pp'),G=[...S.querySelectorAll('[data-s]')],[L,R]=S.querySelectorAll('.ar');
+const TX=["<b>Проект.</b> Архитекторы рисуют дом под вас и&nbsp;ваш участок.","<b>Производство.</b> В&nbsp;среднем три недели делаем панели.","<b>Доставка.</b> Привозим на&nbsp;участок весь домокомплект.","<b>Сборка.</b> Панель за&nbsp;панелью, 7⁠–⁠10&nbsp;дней.","<b>Готово.</b> Тепло зимой и&nbsp;прохладно летом."];
+const AT=[0,2.6,4.8,7,10.6,14],END=AT[5],M=['b0','b1','b2a','b2b','b2c','b2d','b3','b4'].map(n=>{const m=new Image();m.src=n+'.webp';return m}),BOX=[[0,-84,1536,1208],[330,520,1190,490],[826,574,257.33,104.67],[1030,578,344,126],[622,580,312,129.33],[836,584,447.33,174.67],[330,20,1190,990],[330,20,1190,990]];
+const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>1-Math.pow(1-cl(x),3),eo=x=>(x=cl(x),x*x*(3-2*x));
+const put=(i,dy=0)=>X.drawImage(M[i],BOX[i][0],BOX[i][1]+dy,BOX[i][2],BOX[i][3]),path=q=>{X.beginPath();q.forEach((v,i)=>i?X.lineTo(...v):X.moveTo(...v));X.closePath()};
+// every line and every layer comes from the points of the finished house, gen/p26/house.py writes them here: x, top, bottom of each panel joint
+/*house*/const WL=[[1094.0,64.5,852.5],[927.5,135.8,809.8],[803.0,189.1,777.9],[706.5,230.4,753.1],[629.4,263.4,733.4],[566.5,290.3,717.3],[514.1,312.7,703.8],[469.9,331.7,692.5],[432.0,347.9,682.8],[399.2,361.9,674.4],[370.5,374.2,667.0]],WR=[[1094.0,64.5,852.5],[1168.2,138.6,808.0],[1222.9,193.3,775.2],[1265.0,235.3,749.9],[1298.4,268.6,729.9],[1325.5,295.7,713.7],[1348.0,318.1,700.2],[1366.9,337.0,688.9],[1383.0,353.1,679.2],[1396.9,367.0,670.8],[1409.1,379.1,663.5],[1419.7,389.8,657.1],[1429.2,399.3,651.5],[1437.7,407.7,646.4],[1445.3,415.3,641.8],[1452.1,422.2,637.7],[1458.4,428.4,634.0],[1464.0,434.1,630.6],[1469.2,439.3,627.4],[1474.0,444.0,624.6],[1478.4,448.4,621.9],[1482.5,452.5,619.5]],OP=[[[1219.8,333.0],[1285.0,370.0],[1285.0,733.0],[1219.8,769.0]],[[1372.1,422.5],[1421.0,450.5],[1421.0,603.0],[1372.1,618.0]],[[1434.0,459.6],[1448.7,469.3],[1448.7,595.5],[1434.0,601.0]],[[1461.5,476.5],[1472.8,484.0],[1472.8,588.6],[1461.5,593.4]]],UP=[[359.0,368.6],[1101.5,33.1],[1487.2,448.4]],LO=[[361.7,371.6],[1107.7,53.8],[1487.6,451.8]],PT=[[366.6,667.5],[1093.3,861.0],[1483.5,620.0]],PB=[[366.6,709.0],[1093.3,971.0],[1483.5,638.0]];/*house*/
+const NX=WL.length-1,NY=WR.length-1,box=(w,i)=>[[w[i][0],w[i][1]],[w[i+1][0],w[i+1][1]],[w[i+1][0],w[i+1][2]],[w[i][0],w[i][2]]];
+const big=q=>{const d=q[1][0]>q[0][0]?.7:-.7;return[[q[0][0]-d,q[0][1]-3],[q[1][0]+d,q[1][1]-3],[q[2][0]+d,q[2][1]+3],[q[3][0]-d,q[3][1]+3]]};
+const top=w=>w.map(v=>[v[0],v[1]]),ROOF=[UP[0],[UP[1][0],UP[1][1]-2],UP[2],LO[2],...top(WR).reverse(),...top(WL),LO[0]].map((v,i)=>[v[0],v[1]+(i>3?.8:0)]);
+const CX=WL[0][0];
+// the finished house opens from the corner to both ends; boards and window sides are upright, so the edge always runs along them
+const open=k=>{if(k<=0)return;const S=14,l=CX-k*(CX-330+S),r=CX+k*(1520-CX+S),s=(a,b,o)=>{a=Math.round(a*1.5)/1.5;b=Math.round(b*1.5)/1.5;if(b<=a)return;X.save();X.globalAlpha=o;X.beginPath();X.rect(a,0,b-a,1024);X.clip();put(7);X.restore()};
+ s(l+S,r-S,1);for(let i=0;i<7;i++){s(l+i*2,l+i*2+2,(i+.5)/7);s(r-i*2-2,r-i*2,(i+.5)/7)}};
+const seg=(a,b,k,w,al)=>{if(k<=0||al<=0)return;X.globalAlpha=al;X.lineWidth=w;X.beginPath();X.moveTo(...a);X.lineTo(a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k);X.stroke()};
+const T0=(i,n)=>AT[3]+.15+i/n*2.7; // the moment panel i of a wall takes its place
+const draw=t=>{X.setTransform(1.5,0,0,1.5,0,126);X.globalAlpha=1;put(0);X.strokeStyle='#fff';X.lineCap=X.lineJoin='round';
+ const f=(t-AT[1]-.1)/.9,p=t-.1,fa=1-cl(f*2);
+ if(fa>0){[PB,PT].forEach((Q,j)=>[0,2].forEach(i=>seg(Q[1],Q[i],ez((p-j*.15)/.6),2,.95*fa)));PB.forEach((a,i)=>seg(a,PT[i],ez((p-.1)/.4),2,.95*fa))}
+ if(f>0){if(f<1){X.save();path([[330,520],[1520,520],[1520,PB[2][1]],PB[2],PB[1],PB[0],[330,PB[0][1]]]);X.clip();X.globalAlpha=cl(f*3);put(1,(1-ez(f))*104);X.restore();}const o=cl((f-.45)/.55)*(1-cl((t-AT[4]-2.05)/.25));if(o>0){X.globalAlpha=o;put(1)}}
+ // packs: set down one after another, taken away as the walls go up
+ if(t>AT[2]&&t<AT[4])for(let i=0;i<4;i++){const k=ez((t-AT[2]-.1-i*.3)/.45),g=1-cl((t-AT[3]-.6-i*.6)/.3);if(k>0&&g>0){X.globalAlpha=Math.min(k,g);put(2+i,(1-k)*-9)}}
+ // the drawing: a clear model of the house. Every part of it goes when the real part stands there
+ if(t<AT[4]+1){[WL,WR].forEach((w,j)=>{const n=w.length-1;for(let i=n-1;i>=0;i--){if(t>T0(i,n)+.22)continue;const k=ez((p-.45-i/n*.5)/.55);if(k<=0)continue;const q=box(w,i),e=i===n-1;
+   X.globalAlpha=.13*k;X.fillStyle='#fff';path(q);X.fill();if(i||!j)seg(q[3],q[0],k,i?.9:2,i?.55:.95);if(e)seg(q[2],q[1],k,2,.95);seg(q[3],q[2],cl(ez((p-.45)/.95)*n-i),2,.95);seg(q[0],q[1],cl(ez((p-.85)/.9)*n-i),2,.95)}});
+  OP.forEach((q,i)=>{if(t>T0([2,8,12,17][i],NY))return;const k=ez((p-1.2-i*.08)/.4);q.forEach((a,j)=>seg(a,q[(j+1)%4],k,1.6,.95))});
+  const ra=.95*(1-cl((t-AT[4]-.75)/.2)),r=ez((p-1.4)/.6);[UP,LO].forEach(Q=>[0,2].forEach(i=>seg(Q[1],Q[i],r,2,ra)));[0,2].forEach(i=>seg(UP[i],LO[i],ez((p-1.9)/.15),2,ra))}
+ X.globalAlpha=1;
+ if(t>AT[3]){if(t>AT[4]-.3)put(6);else[WL,WR].forEach(w=>{const n=w.length-1;for(let i=0;i<n;i++){const k=cl((t-T0(i,n))/.22);if(k<=0)continue;X.save();path(big(box(w,i)));X.clip();X.globalAlpha=k;put(6);X.restore()}})}
+ X.globalAlpha=1;const c=t-AT[4]-.05; // first the roof, then windows, then the boards
+ if(c>0&&c<2.3){X.save();path(ROOF);X.clip();open(eo(c/.9));X.restore();const w=cl((c-.7)/.35);if(w>0)OP.forEach(q=>{X.save();path(q);X.clip();X.globalAlpha=w;put(7);X.restore()});X.globalAlpha=1;open(eo((c-1)/1.25))}
+ else if(c>0)put(7)};
+let t=0,prev=0,cur=-1,seen=false,play=true,seek=null;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,end=i=>i<4?AT[i+1]-.01:END;
+const stage=x=>{let c=0;for(let i=0;i<5;i++)if(x>=AT[i])c=i;return c};
+const face=()=>{const o=t>=END&&seek===null;BW.classList.toggle('off',!play&&!o);BW.classList.toggle('end',o);PP.setAttribute('aria-label',o?'Сначала':play?'Пауза':'Продолжить')};
+const show=()=>{draw(t);const c=stage(t);if(c!==cur){cur=c;TT.innerHTML=TX[c];G.forEach((g,i)=>g.setAttribute('aria-current',i===c));L.disabled=c===0;R.disabled=c===4}G.forEach((g,i)=>g.style.setProperty('--k',cl((t-AT[i])/(end(i)-AT[i]))));face()};
+const tick=n=>{const d=Math.min(.25,(n-prev)/1000);prev=n;
+ if(seen&&!document.getElementById('vd').classList.contains('on')){if(seek!==null){const v=d*Math.max(5,Math.abs(seek-t)*5);t=t<seek?Math.min(seek,t+v):Math.max(seek,t-v);if(t===seek)seek=null;show()}else if(play&&t<END){t=Math.min(END,t+d);show()}}
  requestAnimationFrame(tick)};
-const go=i=>{clearTimeout(tm);if(calm){t=last(i);show();return}stay=i;if(stage()!==i||t>=RS){t=AT[i];show()}},free=()=>{clearTimeout(tm);stay=-1};
-G.forEach((g,i)=>{g.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearTimeout(tm);tm=setTimeout(()=>go(i),120)}});
- g.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')free()});
- g.addEventListener('click',()=>{go(i);if(!calm&&!g.matches(':hover:not(:active)')||matchMedia('(hover:none)').matches)tm=setTimeout(free,(last(i)-t+3)*1000)})});
-K.addEventListener('pointerdown',()=>held=true);['pointerup','pointercancel','blur'].forEach(e=>addEventListener(e,()=>held=false));K.addEventListener('contextmenu',e=>e.preventDefault());
-document.getElementById('vo').addEventListener('click',()=>film());
-Promise.all(M.map(m=>m.decode())).then(()=>{if(calm)t=last(4);show();window.__bld=x=>{seen=false;t=x;show()};window.__t=()=>t;
- if(!calm){new IntersectionObserver(es=>{seen=es[es.length-1].isIntersecting},{threshold:.35}).observe(K);requestAnimationFrame(n=>{prev=n;tick(n)})}});
+// like stories: a step runs on by itself, on pause it stands still and shows its result
+const go=i=>{i=Math.max(0,Math.min(4,i));const x=play&&t<END||i<4&&t>=END?AT[i]:end(i);if(t>=END)play=true;if(calm){t=end(i);show()}else seek=x};
+const flip=()=>{if(t>=END){play=true;if(calm)t=0;else seek=0}else play=!play;show()};
+G.forEach((g,i)=>g.addEventListener('click',()=>go(i)));const now=()=>stage(seek===null?t:seek);L.onclick=()=>go(now()-1);R.onclick=()=>go(now()+1);PP.onclick=flip;
+let x0=null;K.addEventListener('pointerdown',e=>x0=e.clientX);K.addEventListener('pointercancel',()=>x0=null);K.addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>36)go(now()+(d<0?1:-1));else if(!calm)flip()});
+document.querySelectorAll('.rv .v').forEach(a=>a.addEventListener('click',e=>{if(/claude|anthropic/.test(location.hostname)||e.metaKey||e.ctrlKey)return;e.preventDefault();film(a)}));
+Promise.all(M.map(m=>m.decode())).then(()=>{if(calm){t=END;play=false}show();window.__bld=x=>{seen=false;t=x;show()};
+ if(!calm)requestAnimationFrame(n=>{prev=n;tick(n)});new IntersectionObserver(es=>{const r=es[es.length-1].intersectionRatio;seen=r>.45||seen&&r>.05;if(r===0&&t>=END&&!calm){t=0;seek=null;play=true;show()}},{threshold:[0,.05,.45]}).observe(K)});
 const V=document.getElementById('vd'),B=V.firstElementChild,off=()=>{V.classList.remove('on');B.innerHTML=''};
-const film=()=>{B.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/CksY1nxSCWQ?autoplay=1&rel=0" title="Производство соломенных панелей" allow="autoplay;fullscreen" allowfullscreen></iframe>';V.classList.add('on');V.querySelector('button').focus()};
+document.querySelector('.rv .mr').onclick=e=>{document.getElementById('rvm').hidden=false;e.currentTarget.remove()};
+const film=a=>{const u=a.querySelector('img').src;B.className=a.classList.contains('up')?'up':'';B.style.backgroundImage='url('+u+')';V.querySelector('a').href=a.href;B.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&rel=0&playsinline=1" title="'+a.textContent+'" allow="autoplay;fullscreen" allowfullscreen></iframe>';V.classList.add('on');V.querySelector('button').focus()};
 V.onclick=e=>{if(!B.contains(e.target))off()};addEventListener('keydown',e=>{if(e.key==='Escape')off()})}
-{const C=document.getElementById('calc'),A=document.getElementById('ca'),A2=document.getElementById('cb'),W=document.getElementById('cw'),R=document.getElementById('cr'),P=document.getElementById('pop'),PR={"400": 13750, "600": 17442, "700": 20377, "800": 22266, "900": 24380, "1000": 26270};let w=800;
-const pl=n=>{const t=n%10,h=n%100;return n+'\u00a0'+(t==1&&h!=11?'панель':t>=2&&t<=4&&(h<12||h>14)?'панели':'панелей')};
+{const C=document.getElementById('calc'),A=document.getElementById('ca'),W=document.getElementById('cw'),R=document.getElementById('cr'),P=document.getElementById('pop'),PR={"400": 13750, "600": 17442, "700": 20377, "800": 22266, "900": 24380, "1000": 26270};let w=800;
+const pl=n=>{const t=n%10,h=n%100;return n+'\u00a0'+(t==1&&h!=11?'штука':t>=2&&t<=4&&(h<12||h>14)?'штуки':'штук')};
 const rub=n=>n.toLocaleString('ru-RU').replace(/\s/g,'\u00a0')+'\u00a0₽';
 const val=e=>Math.max(0,parseFloat(String(e.value||e.placeholder).replace(',','.'))||0);
-const draw=()=>{const side=e=>Math.ceil(Math.round(val(e)*1000)/w),n=2*(side(A)+side(A2)),s=rub(n*PR[w]); // whole panels on every side
- R.innerHTML='На стены нужно <b>'+pl(n)+'</b>, это <b>'+s+'</b>. <a href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener">Купить</a>';
- [A,A2].forEach(e=>e.style.width='calc('+Math.max(1.4,String(e.value||e.placeholder).length+.4)+'ch + .6em)')};
-[A,A2].forEach(e=>{e.addEventListener('focus',()=>setTimeout(()=>e.select(),0));
+const HT=3,row=(n,s,q,b)=>'<div class="rw"><span class="n">'+n+'</span><span class="s">'+s+'</span><span class="q">'+q+'</span><span class="b">'+b+'</span></div>';
+const draw=()=>{const n=Math.ceil(Math.round(val(A)*1000/(w/1000*HT))/1000); // a panel is as tall as the wall, 3 m
+ R.innerHTML=row('Панели',rub(n*PR[w]),pl(n),'<a href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener">Купить</a>');
+ [A].forEach(e=>e.style.width='calc('+Math.max(1.4,String(e.value||e.placeholder).length+.4)+'ch + .6em)')};
+[A].forEach(e=>{e.addEventListener('focus',()=>setTimeout(()=>e.select(),0));
 e.addEventListener('input',()=>{const v=e.value.replace(/[^0-9.,]/g,'').replace(/([.,].*)[.,]/,'$1');if(v!==e.value)e.value=v;draw()});
 e.addEventListener('keydown',k=>{if(k.key==='Enter')e.blur()});e.addEventListener('blur',()=>{if(!e.value)e.value=e.placeholder;draw()})});
 const close=()=>{P.classList.remove('on');W.classList.remove('open');W.setAttribute('aria-expanded','false')};
 W.onclick=e=>{e.stopPropagation();if(P.classList.contains('on'))return close();W.classList.add('open');W.setAttribute('aria-expanded','true');
  P.innerHTML=Object.keys(PR).map(k=>'<button type="button" role="option" data-v="'+k+'"'+(k==w?' class="on"':'')+'>'+k+' мм</button>').join('');
- const r=W.getBoundingClientRect(),q=C.getBoundingClientRect(),x=Math.min(r.left-6,innerWidth-12-P.offsetWidth);P.style.left=(x-q.left)+'px';P.style.top=(r.bottom-q.top+8)+'px';P.classList.add('on');
+ const r=W.getBoundingClientRect(),q=C.getBoundingClientRect(),x=Math.min(r.left-6,document.documentElement.clientWidth-12-P.offsetWidth);P.style.left=(x-q.left)+'px';P.style.top=(r.bottom-q.top+8)+'px';P.classList.add('on');
  P.querySelectorAll('button').forEach(b=>b.onclick=()=>{w=+b.dataset.v;W.textContent=w+' мм';close();draw()})};
 document.addEventListener('click',e=>{if(!P.contains(e.target))close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});addEventListener('resize',close);draw()}
 </script>
