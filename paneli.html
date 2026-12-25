@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Соломенные панели для строительства дома – Натуральные линии</title>
+<meta name="description" content="Каркасные панели с утеплителем из прессованной соломы. Панель от 13 750 ₽, домокомплект собирают за 7–10 дней.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--f:"Inter Tight";--ls:-.01em}
+body{font-family:var(--f),Helvetica,Arial,sans-serif;color:#1F1D1A;background:#fff;-webkit-font-smoothing:antialiased}
+
+a{color:inherit;text-decoration:none}
+.top{position:fixed;left:0;right:0;top:0;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:30px 4vw;color:#fff;font-size:13.5px;letter-spacing:.01em;transition:background .3s,color .3s,padding .3s,transform .35s}
+.top img{height:38px;display:block}.top .lk{display:none}
+.top nav{display:flex;gap:28px}.top .r{justify-self:end;display:flex;gap:28px}
+.top.solid{background:#fff;color:#1F1D1A;padding:14px 4vw;box-shadow:0 1px 0 rgba(31,29,26,.08)}
+.top.solid .lw{display:none}.top.solid .lk{display:block}.top.solid img{height:34px}
+.top.away{transform:translateY(-100%)}
+
+.hero{position:relative;height:88svh;min-height:600px;overflow:hidden;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:before{content:"";position:absolute;left:0;right:0;top:0;height:220px;z-index:1;background:linear-gradient(rgba(25,20,15,.42),rgba(25,20,15,0))}
+.cap{z-index:1}
+.cap{position:absolute;left:4vw;right:4vw;bottom:5vh;font-weight:600;font-size:clamp(28px,3.1vw,60px);line-height:1.05;letter-spacing:-.012em;white-space:nowrap;text-shadow:0 1px 28px rgba(20,14,10,.28)}
+.cap br{display:none}
+@media(max-width:900px){.cap{font-size:clamp(26px,6.4vw,44px);white-space:normal}.cap br{display:inline}}
+body.k .hero img{object-position:50% 22%}
+body.k .hero{min-height:max(600px,calc(100vw/1.75))}
+@media(max-aspect-ratio:3/2){body.k .hero img{object-position:0% 50%}}
+
+.goods{padding:16px 4vw 40px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.g{position:relative;aspect-ratio:4/4.6;overflow:hidden;color:#1F1D1A}
+.g .im{position:absolute;left:0;right:0;top:0;height:80%}
+.g .im img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
+.g .t{position:absolute;left:44px;right:44px;bottom:40px}
+.g h2{font-weight:600;font-size:clamp(34px,3.3vw,56px);line-height:1;letter-spacing:-.03em}
+.g .what{margin-top:12px;font-size:clamp(16px,1.15vw,19px);line-height:1.4;max-width:26em}
+.g .act{margin-top:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 28px;font-size:clamp(16px,1.15vw,19px)}
+.g .btn{font-weight:600}
+.g .btn:after{content:" →"}
+.g .more{cursor:pointer;opacity:.7}
+.g .more:hover,.g .btn:hover{opacity:.6}
+/* варианты карточек */
+body.c2 .goods{grid-template-columns:1fr}
+body.c2 .g{aspect-ratio:auto;min-height:min(40vw,560px)}
+body.c2 .g .im{right:auto;width:62%;height:100%}
+body.c2 .g .im img{-webkit-mask:linear-gradient(90deg,#000 72%,transparent);mask:linear-gradient(90deg,#000 72%,transparent)}
+body.c2 .g .t{left:56%;right:5vw;bottom:auto;top:50%;transform:translateY(-50%)}
+
+.dr{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;pointer-events:none}
+.dr:before{content:"";position:absolute;inset:0;background:rgba(25,20,15,.38);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;transition:opacity .3s}
+.dr aside{position:relative;width:min(880px,100%);max-height:calc(100svh - 48px);overflow:auto;display:grid;grid-template-columns:42% 1fr;background:#cfc5bd;color:#1F1D1A;opacity:0;transform:translateY(14px) scale(.985);transition:opacity .3s,transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 30px 80px rgba(20,14,10,.25)}
+.dr .pic{background-size:cover;background-position:50% 55%;min-height:420px}
+.dr .bd{padding:44px 44px 40px}
+.dr.on{pointer-events:auto}.dr.on:before{opacity:1}.dr.on aside{opacity:1;transform:none}
+.dr h3{font-weight:600;font-size:clamp(30px,2.6vw,42px);line-height:1;letter-spacing:-.03em;margin:0 0 26px}
+.dr dl{display:grid;grid-template-columns:auto 1fr;gap:11px 28px;font-size:15px;line-height:1.35;margin:0}
+.dr dt{opacity:.6}.dr dd{margin:0;font-weight:500}
+.dr p{margin-top:26px;font-size:15px;line-height:1.5;opacity:.85}
+.dr .x{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.5);cursor:pointer;font-size:0;transition:background .2s}
+.dr .x:before,.dr .x:after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:#1F1D1A;transform:translate(-50%,-50%) rotate(45deg)}
+.dr .x:after{transform:translate(-50%,-50%) rotate(-45deg)}
+.dr .x:hover{background:rgba(255,255,255,.85)}
+@media(max-width:760px){.dr{padding:0;place-items:end stretch}.dr aside{grid-template-columns:1fr;max-height:88svh}.dr .pic{min-height:200px}.dr .bd{padding:28px 6vw 36px}}
+
+@media(max-width:760px){
+ .top nav{display:none}.top img{height:30px}.top{padding:18px 6vw}.top.solid{padding:12px 6vw}.top.solid img{height:28px}
+ .hero img{object-position:58% 50%}
+ .cap{left:6vw;right:6vw;bottom:10vh;font-size:clamp(22px,6.4vw,34px);white-space:normal}.cap br{display:inline}
+ .top{grid-template-columns:1fr auto}.top .r a:first-child{display:none}
+ .goods{grid-template-columns:1fr;padding:8px 0 24px;gap:8px}body.c2 .g .t,body.c5 .g .t{position:static;transform:none;padding:0 6vw 40px}body.c2 .g .im,body.c5 .g .im{position:static;width:100%;height:auto;aspect-ratio:4/3}.g{aspect-ratio:auto}.g .im{position:static;height:auto;aspect-ratio:4/3}.g .t{position:static;padding:0 6vw 40px}.g h2{font-size:38px}
+ }
+
+/* strips v2 */
+.g .im{position:relative}
+.g .ar{position:absolute;top:50%;z-index:2;width:46px;height:46px;margin-top:-23px;border:0;border-radius:50%;background:rgba(94,110,56,.38);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);cursor:pointer;opacity:0;transition:opacity .3s,background .2s}
+.g .ar:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;border:solid rgba(255,255,255,.95);border-width:0 1.5px 1.5px 0;transform:translate(-65%,-50%) rotate(-45deg)}
+.g .ar.l:after{transform:translate(-35%,-50%) rotate(135deg)}
+.g .ar.l{left:22px}.g .ar.r{right:22px}
+.g .im:hover .ar{opacity:1}.g .ar:hover{background:rgba(94,110,56,.7)}
+.g .ar[hidden]{display:block;opacity:0!important;pointer-events:none}
+.g .sw{align-items:center}
+.g .sw .all{margin-left:6px;font-size:14px;color:#fff;text-decoration:none;padding:5px 13px;border-radius:14px;background:rgba(94,110,56,.75);white-space:nowrap}
+.g .sw .all:hover{background:#5E6E38}
+@media(hover:none){.g .ar{opacity:.9}}
+
+body.c2 .goods{grid-template-columns:1fr;max-width:1280px;margin:0 auto;gap:16px}
+@media(min-width:761px){body.c2 .g{aspect-ratio:auto;min-height:0;height:clamp(420px,36vw,500px)}
+body.c2 .g .im{right:auto;width:58%;height:100%}
+body.c2 .g .t{left:58%;right:56px;bottom:auto;top:50%;transform:translateY(-50%)}}
+@media(max-width:760px){body.c2 .g,body.c5 .g{height:auto}.g .im{overflow:hidden}.g .trk{-webkit-mask:none;mask:none}.g .sw{gap:12px}.g .sw i{width:30px;height:30px}}
+.g .im{overflow:hidden}
+.g .trk{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.g .trk::-webkit-scrollbar{display:none}
+.g .trk>.sl{flex:0 0 100%;height:100%;overflow:hidden;scroll-snap-align:start}
+.g .trk img{-webkit-mask:none!important;mask:none!important}
+.g .sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.g .sw i{width:26px;height:26px;border-radius:50%;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);transition:transform .2s}
+.g .sw i.on{box-shadow:inset 0 0 0 1px rgba(0,0,0,.12),0 0 0 2px #fff,0 0 0 3px #1F1D1A}
+.g .sw i:hover{transform:scale(1.12)}
+.g .swn{margin-top:10px;font-size:14px;opacity:.75;min-height:1.2em}
+.g .more{opacity:1;color:#1F1D1A;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.g .more:hover{opacity:1;border-bottom-color:rgba(31,29,26,.25)}
+.g .btn:hover{opacity:.65}
+.g .also{margin-top:18px;font-size:15px;opacity:.8}
+.g .also a{color:inherit}
+
+/* card elements v3 */
+.g .act{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.g .btn,.g .more{display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:6px;font-size:15px;font-weight:500;letter-spacing:.005em;text-decoration:none;transition:background .2s,color .2s;border:0!important}
+.g .btn{background:rgba(94,110,56,.9);color:#fff}
+.g .btn:hover{background:#5E6E38;opacity:1}
+.g .btn:after{content:"";display:none}
+.g .more{background:rgba(31,29,26,.07);color:#1F1D1A}
+.g .more:hover{background:rgba(31,29,26,.12);opacity:1}
+.g .cl{margin-top:26px;font-size:14px;line-height:1}
+.g .cl span{opacity:.6}
+.g .cl b{font-weight:500;margin-left:6px}
+.g .sw{margin-top:12px}
+.g .swn{display:none}
+.g .sw .all{margin-left:8px;padding:0;background:none!important;color:#1F1D1A;font-size:14px;border-radius:0;opacity:.75}
+.g .sw .all:hover{opacity:1}
+.g .also{margin-top:22px}
+
+/* button variants */
+.g .btn span{white-space:pre}
+body[class*=" b"] .g .btn,body[class*=" b"] .g .more{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;font-size:15px;transition:all .2s}
+body[class*=" b"] .g .btn:after,body[class*=" b"] .g .more:after,body[class*=" b"] .g .more:before{content:none}
+/* b1 quiet: text + green round arrow */
+
+.b1 .g .more:hover{opacity:1}
+
+/* shared spec link for pill variants */
+
+/* b2 moss: soft translucent oval */
+
+/* b3 capsule in two parts */
+
+/* b4 charcoal pill with inner round arrow */
+
+/* b5 frosted rounded rectangle, green dot-arrow inside */
+
+.g .what{max-width:30em}
+.g .cl{min-height:14px;margin-top:22px}.g .cl b{margin-left:0;font-weight:400;opacity:.65}
+.g .sw{margin-top:8px}
+.g .act{flex-wrap:nowrap}
+.g .hint{position:relative;margin-top:22px;font-size:14px;display:inline-block}
+.g .hq{cursor:help;opacity:.6;display:inline-flex;align-items:center;gap:8px}
+.g .hq:after{content:"?";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:rgba(31,29,26,.1);font-size:11px;font-weight:600}
+.g .hint:hover .hq{opacity:1}
+.g .hp{position:absolute;left:0;bottom:calc(100% + 10px);width:320px;padding:16px 18px;background:#fff;border-radius:14px;box-shadow:0 10px 40px rgba(31,29,26,.16);font-size:14px;line-height:1.45;opacity:0;transform:translateY(6px);pointer-events:none;transition:opacity .2s,transform .2s;z-index:5}
+.g .hp a{display:block;margin-top:10px;color:#5E6E38;font-weight:500;text-decoration:none}
+.g .hint:hover .hp,.g .hint.open .hp{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:760px){.g .act{flex-wrap:wrap}}
+
+.g .help{margin-top:30px;font-size:14px;line-height:1.45;max-width:30em;opacity:.7}
+.g .help a{color:inherit;font-weight:600;text-decoration:none;white-space:nowrap}
+.g .help a:hover{color:#5E6E38}
+/* type variants */
+
+body.t3 .g h2{font-size:clamp(24px,1.9vw,30px);letter-spacing:-.02em;line-height:1.15}
+body.t3 .g .what{font-size:clamp(24px,1.9vw,30px);letter-spacing:-.02em;line-height:1.15;margin-top:0;opacity:.55;max-width:17em}
+
+.dr aside{width:min(1080px,100%);height:min(720px,calc(100svh - 48px));overflow:hidden;grid-template-columns:40% 1fr}
+.dr .pic{position:relative;min-height:0;background-color:inherit}
+.dr .bd{overflow:auto;padding:52px 56px 56px 40px;scrollbar-width:thin}
+.dr small{display:block;font-size:13px;opacity:.55;margin-bottom:10px}
+.dr h3{font-size:clamp(40px,3.6vw,56px);letter-spacing:-.045em;line-height:.95;margin:0 0 22px}
+.dr .ld{font-size:18px;line-height:1.5;margin:0;opacity:1;max-width:32em}
+.dr h4{font-size:13px;font-weight:600;letter-spacing:.02em;margin:40px 0 14px;opacity:.55;font-weight:500}
+.dr dl{gap:10px 28px;grid-template-columns:minmax(120px,auto) 1fr}
+.dr ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:15px;line-height:1.4}
+.dr li{padding-left:22px;position:relative}
+.dr li:before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;border-radius:50%;background:#5E6E38;opacity:.75}
+.dr .bd p{font-size:15px;line-height:1.55;margin:0;max-width:36em;opacity:.9}
+.dr .dbtn{position:absolute;left:32px;bottom:32px;display:inline-flex;align-items:center;gap:0;font-size:15px;font-weight:600;color:#1F1D1A;text-decoration:none}
+.dr .dbtn .bk,.dr .dbtn .bz,.dr .dbtn .bl,.dr .dbtn .bp{white-space:pre}
+.dr .dbtn:after{content:"";margin-left:14px;width:34px;height:34px;border-radius:50%;background:#5E6E38 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='M2 7h10M8 3l4 4-4 4' fill='none' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E") center no-repeat;transition:transform .2s}
+.dr .dbtn:hover:after{transform:translateX(3px)}
+@media(max-width:760px){.dr aside{height:auto;max-height:92svh;overflow:auto;grid-template-columns:1fr}.dr .pic{min-height:290px;background-position:50% 35%;background-size:auto 78%}.dr .bd{overflow:visible;padding:28px 6vw 40px}.dr .dbtn{left:6vw;bottom:16px}.dr h3{font-size:40px}.dr .ld{font-size:16.5px}}
+
+.g .help{position:relative;margin-top:34px;padding-left:30px;font-size:14px;line-height:1.45;max-width:26em;opacity:.62}
+.g .help:before{content:"";position:absolute;left:0;top:-1px;width:18px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%231F1D1A' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center/contain no-repeat}
+.g .help a{color:inherit;font-weight:inherit;text-decoration:none;border-bottom:1px solid rgba(31,29,26,.3);white-space:normal}
+.g .help a:hover{border-bottom-color:#1F1D1A}
+.sw .all{display:inline-flex;align-items:center;height:26px;line-height:1;margin-left:6px;opacity:.6}
+
+.g .sw{flex-wrap:nowrap;gap:clamp(6px,.7vw,10px)}
+.g .sw i{flex:none}
+@media(max-width:1180px){.g .sw i:nth-of-type(n+9){display:none}}
+@media(max-width:420px){.g .sw i:nth-of-type(n+8){display:none}}
+
+.dr .bd .jl{font-size:clamp(22px,1.75vw,27px);line-height:1.22;letter-spacing:-.02em;margin:0;max-width:22em;color:rgba(31,29,26,.55)}
+.dr .bd .jl b{display:block;color:#1F1D1A;font-weight:600}
+.dr small{margin-bottom:14px}
+.dr h4{font-size:clamp(22px,1.75vw,27px);letter-spacing:-.02em;font-weight:600;opacity:1;margin:56px 0 18px;line-height:1.1}
+.dr dl{font-size:15px}
+.dr li:before{width:5px;height:5px;top:.6em;background:#1F1D1A;opacity:.35}
+.dr li{padding-left:18px}
+@media(max-width:760px){.dr .jl,.dr h4{font-size:22px}.g .ar{display:none}}
+
+/* journal buttons */
+body.b6 .g .btn{all:unset;cursor:pointer;display:inline-flex;align-items:baseline;font-size:clamp(18px,1.4vw,21px);letter-spacing:-.01em;color:rgba(31,29,26,.5);transition:color .2s}
+body.b6 .g .btn span{white-space:pre}
+body.b6 .g .btn:after{display:none!important}
+body.b6 .g .btn .bl{color:#1F1D1A;font-weight:600;transition:color .2s}
+body.b6 .g .btn:hover .bl{color:#5E6E38}
+
+body.b6 .g .more{all:unset;cursor:pointer;font-size:clamp(18px,1.4vw,21px);letter-spacing:-.01em;color:rgba(31,29,26,.5);margin-left:28px;transition:color .2s}
+body.b6 .g .more:hover{color:#1F1D1A}
+body.b6 .g .act{align-items:baseline}
+
+@media(max-width:760px){body.b6 .g .more{margin-left:0;margin-top:10px;display:block}body.b6 .g .act{display:block}}
+.dr .dbtn:after{display:none}
+.dr .dbtn{font-weight:400;color:rgba(31,29,26,.5);font-size:17px}
+.dr .dbtn .bl{color:#1F1D1A;font-weight:600}
+.dr .dbtn:hover .bl{color:#5E6E38}
+
+/* c5 light, roomy */
+body.c5 .goods{grid-template-columns:1fr;max-width:1200px;margin:0 auto;padding:24px 4vw 40px;gap:16px;box-sizing:content-box}
+@media(min-width:761px){
+body.c5 .g{height:clamp(460px,40vw,560px)}
+body.c5 .g .im{right:auto;width:56%;height:100%}
+body.c5 .g .t{left:56%;right:56px;top:0;bottom:0;transform:none;display:flex;flex-direction:column;justify-content:center}
+body.c5 .g .sw,body.c5 .g .cl{margin-top:32px}
+body.c5 .g .cl+.sw{margin-top:8px}
+body.c5 .g .act{margin-top:32px}
+body.c5 .g .help{margin-top:32px}
+}
+
+.why{max-width:1200px;margin:0 auto;padding:clamp(40px,6vw,90px) 4vw clamp(80px,9vw,130px);box-sizing:content-box;display:grid;gap:16px}
+.why .v{position:relative;min-height:clamp(420px,46vw,620px);background-size:cover;background-position:center;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(28px,4vw,56px);box-sizing:border-box}
+.why .v:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(20,14,10,.38))}
+.why .v.dk{color:#1F1D1A}.why .v.dk:before{background:linear-gradient(180deg,transparent 40%,rgba(255,250,240,.35))}
+.why .v>*{position:relative}
+.why .v b{font-size:clamp(64px,10.5vw,168px);line-height:.9;letter-spacing:-.055em;font-weight:600}
+.why .v p{font-size:clamp(19px,1.7vw,26px);line-height:1.25;letter-spacing:-.02em;max-width:24em;margin:clamp(14px,1.6vw,22px) 0 0;opacity:.85}
+@media(max-width:760px){.why{padding-left:0;padding-right:0;gap:8px}.why .v{min-height:118vw}.why .v b{font-size:15vw}}
+
+.cmp{max-width:1200px;margin:0 auto;padding:clamp(80px,10vw,150px) 4vw clamp(80px,9vw,130px);box-sizing:content-box}
+.cmp .cmt{font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.03em;font-weight:600;margin:0 0 clamp(36px,4vw,56px)}
+.cmp .cg{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cmp .cc{padding:clamp(28px,3.4vw,52px)}
+.cmp .cc.o{background:#F6F4F1;color:rgba(31,29,26,.4)}
+.cmp .cc.g{background:#EEE9E2;color:#1F1D1A}
+.cmp .cc h3{font-size:15px;font-weight:600;margin:0 0 clamp(22px,2.4vw,34px);letter-spacing:0}
+.cmp .cc p{margin:0;font-size:clamp(22px,2.1vw,32px);line-height:1.15;letter-spacing:-.025em;padding:clamp(10px,1vw,14px) 0}
+@media(max-width:760px){.cmp .cg{grid-template-columns:1fr;gap:8px}.cmp{padding-left:0;padding-right:0}.cmp .cmt{padding:0 6vw}}
+
+.story{max-width:1200px;margin:0 auto;padding:calc(clamp(64px,9vw,140px) - 40px) 4vw clamp(60px,8vw,120px);box-sizing:content-box;display:grid;gap:clamp(64px,9vw,140px)}
+.story .st{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.story .st:nth-child(2) .si{order:2}
+.story .si{aspect-ratio:4/3;background-size:cover;background-position:center}
+.story p{margin:0;font-size:clamp(26px,2.6vw,40px);line-height:1.14;letter-spacing:-.03em;color:rgba(31,29,26,.45);max-width:14em}
+.story p b{color:#1F1D1A;font-weight:600}
+@media(max-width:760px){.story{padding-left:0;padding-right:0}.story .st{grid-template-columns:1fr;gap:24px}.story .st:nth-child(2) .si{order:0}.story p{padding:0 6vw;font-size:26px}}
+
+/* two type sizes per card: title/description and the buy line; everything small matches the buy line */
+body.b6 .g .help,body.b6 .g .cl,body.b6 .g .swn,body.b6 .g .sw .all{font-size:clamp(18px,1.4vw,21px);letter-spacing:-.01em;line-height:1.3;color:rgba(31,29,26,.5);opacity:1}
+body.b6 .g .help{padding-left:32px;max-width:24em}
+body.b6 .g .help:before{top:.15em;width:20px;height:20px;opacity:.5}
+body.b6 .g .help a{border-bottom-color:rgba(31,29,26,.25)}
+
+.ct{max-width:1200px;margin:0 auto;padding:0 4vw clamp(60px,8vw,120px);box-sizing:content-box}
+.ct .ch{margin:0;font-size:clamp(26px,2.6vw,40px);line-height:1.14;letter-spacing:-.03em;color:rgba(31,29,26,.45);max-width:20em}
+.ct .ch b{color:#1F1D1A;font-weight:600}
+.ct .cg{margin-top:clamp(40px,4vw,64px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px;font-size:clamp(18px,1.4vw,21px);letter-spacing:-.01em;line-height:1.35;color:#1F1D1A}
+.ct .cg span{display:block;color:rgba(31,29,26,.5);margin-bottom:6px}
+.ct .cg a{display:block;width:fit-content;color:inherit;text-decoration:none}
+.ct .cg a .u,.ct .cg a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s ease}
+.ct .cg a:hover{background-size:100% 1px}
+.ct .mp{position:relative;margin-top:clamp(40px,4vw,64px);overflow:hidden;aspect-ratio:1770/782;background:#E7E2DB}
+.ct .mp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 53%}
+.ct .mp iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .6s;filter:grayscale(.75) sepia(.18) contrast(.96)}
+.ct .mp.on iframe{opacity:1}.ct .mp.on i,.ct .mp.on small{display:none}
+.ct .mp i{position:absolute;left:50%;top:53%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#5E6E38;box-shadow:0 0 0 8px rgba(94,110,56,.22),0 0 0 22px rgba(94,110,56,.1)}
+.ct .mp a{position:absolute;z-index:2;left:20px;top:20px;font-size:15px;color:#1F1D1A;background:#fff;padding:10px 16px;border-radius:6px;text-decoration:none;box-shadow:0 0 0 rgba(31,29,26,0);transition:box-shadow .3s,transform .3s}.ct .mp a:hover{box-shadow:0 6px 20px rgba(31,29,26,.14);transform:translateY(-1px)}
+.ct .mp small{position:absolute;right:12px;bottom:8px;font-size:11px;color:rgba(31,29,26,.5)}
+.ft{max-width:1200px;margin:0 auto;padding:0 4vw 40px;box-sizing:content-box;display:flex;align-items:center;justify-content:space-between;font-size:14px;color:rgba(31,29,26,.5)}
+.ft img{height:28px}
+@media(max-width:900px){.ct .cg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ct .cg{grid-template-columns:1fr}.ct .mp{aspect-ratio:auto;height:380px}}
+
+.ms{background:#5E6E38;color:#fff;margin:0 0 clamp(80px,10vw,150px);padding:clamp(88px,9.5vw,150px) 4vw}
+.ms .mi{max-width:1200px;margin:0 auto}
+.ms .fl{display:block;width:100%;max-width:360px;height:auto;margin-bottom:clamp(28px,3vw,44px);filter:brightness(0) invert(1);opacity:.85}
+.ms p{margin:0;font-size:clamp(24px,2.4vw,36px);line-height:1.14;letter-spacing:-.03em;color:rgba(255,255,255,.6);max-width:22em}
+.ms p b{color:#fff;font-weight:600}
+.ms .ey{display:block;font-size:clamp(17px,1.3vw,20px);font-weight:500;letter-spacing:-.01em;color:rgba(255,255,255,.8);margin-bottom:16px}
+@media(max-width:760px){.ms{padding:80px 6vw}.ms .fl{max-width:none}.ms p{font-size:24px}.ct{padding-left:0;padding-right:0}.ct .ch,.ct .cg{padding-left:6vw;padding-right:6vw}}
+
+/* specs on phones: a card floating over the dimmed page, never a second page; tap outside, the cross or a pull down closes it */
+.dr .buy{display:none}
+@media(max-width:760px){
+.dr{place-items:stretch;padding:max(56px,env(safe-area-inset-top)) 10px 10px}
+.dr aside{display:block;height:auto;max-height:100%;overflow:auto;overscroll-behavior:contain;border-radius:22px;transform:none!important;top:30px;transition:opacity .25s,top .3s cubic-bezier(.2,.7,.2,1)}
+.dr.on aside{top:var(--pull,0px)}
+.dr .x{position:fixed;top:calc(max(56px,env(safe-area-inset-top)) + 12px);right:22px;z-index:3;width:40px;height:40px;background:rgba(255,255,255,.75)}
+.dr .dbtn{display:none}
+.dr .pic{min-height:250px}
+.dr .bd{padding:24px 24px 0}
+.dr .buy{display:block;position:sticky;bottom:0;margin:40px -24px 0;padding:16px 24px 18px;background:var(--bg)}
+.dr .buy p{margin:0;font-size:24px;letter-spacing:-.02em;line-height:1.15;opacity:1;max-width:none;color:#1F1D1A}
+.dr .buy p b{font-weight:600}
+.dr .buy p span{color:rgba(31,29,26,.55)}
+.dr .buy a{display:flex;align-items:center;justify-content:center;height:60px;margin-top:14px;background:var(--pill,#fff);border-radius:999px;font-weight:600;font-size:24px;letter-spacing:-.02em;color:var(--pillc,#1F1D1A);text-decoration:none}
+}
+/* calculator: one journal sentence you edit in place; you bring the wall size, it hands back bags and the sum */
+.calc{font-size:clamp(26px,2.6vw,40px);letter-spacing:-.03em;--gap:clamp(64px,9vw,140px);max-width:1200px;margin:0 auto;padding:calc(var(--gap) - 40px) 4vw var(--gap);box-sizing:content-box}
+.calc+.story{padding-top:0!important}
+.calc .cq{margin:0;font-size:1em;line-height:1.4;color:rgba(31,29,26,.45);max-width:none}
+.calc .cq b{color:#1F1D1A;font-weight:600}
+.calc .ca{color:#1F1D1A;white-space:nowrap;cursor:text;-webkit-tap-highlight-color:transparent}
+.calc input{font:inherit;letter-spacing:inherit;color:#1F1D1A;width:2.6ch;border:0;background:#EFEBE4;padding:.02em .3em .06em;margin:0 .06em;text-align:center;border-radius:.3em;box-shadow:inset 0 0 0 1.5px rgba(31,29,26,.14);transition:box-shadow .15s,background .15s}
+.calc input:hover{box-shadow:inset 0 0 0 1.5px rgba(31,29,26,.3)}
+.calc input:focus{outline:none;background:#fff;box-shadow:inset 0 0 0 2px #5E6E38}
+.calc input::placeholder{color:rgba(31,29,26,.3)}
+.calc .nw{white-space:nowrap}
+.calc{position:relative}
+.calc .ch{font:inherit;letter-spacing:inherit;color:#1F1D1A;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;white-space:nowrap;padding:.02em .3em .06em;margin:0 .06em;border-radius:.3em;background:#EFEBE4;box-shadow:inset 0 0 0 1.5px rgba(31,29,26,.14);transition:box-shadow .15s,background-color .15s,transform .15s}
+.calc .ch:hover{box-shadow:inset 0 0 0 1.5px rgba(31,29,26,.3)}
+.calc .ch:active{transform:scale(.97)}
+.calc .ch.open{background:#fff;box-shadow:inset 0 0 0 2px #5E6E38}
+.calc .ch:focus{outline:none}
+.calc .pop{position:absolute;z-index:20;min-width:180px;padding:6px;background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(31,29,26,.06),0 12px 32px rgba(31,29,26,.14);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top left;pointer-events:none;transition:opacity .16s ease,transform .2s cubic-bezier(.2,.8,.2,1)}
+.calc .pop.on{opacity:1;transform:none;pointer-events:auto}
+.calc .pop button{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;min-height:48px;padding:0 14px;border:0;border-radius:11px;background:none;font:inherit;font-size:1em;letter-spacing:inherit;color:rgba(31,29,26,.5);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap}
+.calc .pop button:hover{background:#F5F2ED;color:#1F1D1A}
+.calc .pop button.on{color:#5E6E38;font-weight:600}
+.calc .pop button.on:hover{background:none;cursor:default}
+.calc .cr{margin-top:.6em;font-size:1em;line-height:1.25;color:#1F1D1A}
+.calc .rw{display:grid;grid-template-columns:1fr auto 6.5em 4.5em;column-gap:1em;align-items:baseline;padding:.15em 0}
+.calc .rw .q,.calc .rw .s{text-align:right;font-variant-numeric:tabular-nums}
+.calc .rw .q{color:rgba(31,29,26,.5)}
+.calc .rw .s{font-weight:600}
+.calc .rw .b{text-align:right}
+.calc .rw a{display:inline-flex;align-items:center;min-height:44px;margin:-8px 0;color:#1F1D1A;text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1px}
+.calc .rw.t{margin-top:.5em}
+.calc .rw.t .n{font-weight:600}
+@media(max-width:760px){
+.calc{padding-left:6vw;padding-right:6vw}
+.calc .rw{grid-template-columns:1fr auto;row-gap:0;padding:.3em 0}
+.calc .rw .n{order:1}.calc .rw .s{order:2}.calc .rw .q{order:3;text-align:left}.calc .rw .b{order:4}
+}
+/* buy pill tone */
+
+/* price is the sum alone; the pack size lives in Характеристики */
+.g .btn .bk:not(.set){display:none!important}
+/* plaster: product cards and the mission band read as a trowelled clay wall, quietly */
+.g,.ms{position:relative;isolation:isolate}
+.g:after,.ms:after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background:url(tex.jpg) center/cover no-repeat;mix-blend-mode:soft-light;opacity:.5}
+.ms:after{opacity:.35}
+/* phones: the card reads top to bottom: what it is, the product, its colours, then buying. Buy line variants via body[data-buy] */
+@media(max-width:760px){
+body .goods article.g{display:flex!important;flex-direction:column;aspect-ratio:auto!important;min-height:0!important;height:auto!important;padding:30px 0 26px!important}
+body .goods article.g{border-radius:16px;overflow:hidden;clip-path:inset(0 round 16px)}
+body .goods .g .t{display:contents!important}
+body .goods .g .t>*{margin-left:24px!important;margin-right:24px!important}
+body .goods .g h2{order:1;margin-top:0!important}
+body .goods .g .what{order:2;margin-top:4px!important}
+body .goods .g .im{order:3;position:relative!important;inset:auto!important;left:auto!important;top:auto!important;bottom:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/11;transform:none!important;margin:6px 0 0}
+body .goods .g .trk{overflow-y:hidden!important;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+body .goods .g .im{overflow:hidden}
+body .goods .g .trk img{width:100%;height:100%;object-fit:cover;transform:scale(1.22)}
+body .goods .g .cl{order:4;display:block;height:20px;line-height:20px;margin:16px 24px 10px!important;overflow:hidden;white-space:nowrap}
+body .hero img#ph{object-position:100% 50%!important}
+body .goods .g .sw{order:4;margin-top:0!important}
+body .goods .g .swn{order:4;min-height:1.3em;margin-top:12px!important;line-height:1.3}
+body .goods .g .act{order:5}
+body .goods .g .help{order:6}
+body.b6 .g .act{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin-top:22px!important}
+body.b6 .g .act .btn{display:flex;align-items:center;min-height:52px;text-decoration:none;border:0;box-shadow:none;background:none;color:#1F1D1A;font-size:17px;letter-spacing:-.01em}
+body.b6 .g .act .btn:before{display:none}
+body.b6 .g .act .btn span{border:0;background:none}
+body.b6 .g .act .more{align-self:flex-start;padding:12px 0;margin:0}
+/* 1: thin outline pill */
+
+/* 2: Купить with a green round arrow right after it, then the price */
+
+/* 3: price on the left, dark pill on the right */
+
+/* 4: price line above, white pill below with only Купить; price, Купить and Характеристики share the size of the card text */
+body.b6.b6[data-buy=d] .g .act{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0;font-size:24px;letter-spacing:-.02em;line-height:1.15}
+body.b6.b6[data-buy=d] .g .act .btn{display:contents;font-size:24px}
+body.b6.b6[data-buy=d] .g .act .btn span{font-size:24px;letter-spacing:-.02em}
+body.b6.b6[data-buy=d] .g .act .btn .bp{order:1;font-weight:600;color:#1F1D1A}
+body.b6.b6[data-buy=d] .g .act .btn .bz{order:0;color:rgba(31,29,26,.55);margin-right:.25em;white-space:normal}
+body.b6.b6[data-buy=d] .g .act .btn .bk:not(:empty)+.bz{display:none}
+body.b6.b6[data-buy=d] .g .act .btn .bk:empty+.bz{display:inline}
+body.b6.b6[data-buy=d] .g .act .btn .bk{order:2;color:rgba(31,29,26,.55);white-space:pre}
+body.b6.b6[data-buy=d] .g .act .btn .bk:not(:empty):before{content:" за"}
+body.b6.b6[data-buy=d] .g .act .btn .bl{order:3;flex:0 0 100%;display:flex;align-items:center;justify-content:center;height:60px;margin-top:18px;background:var(--pill,#fff);border-radius:999px;font-weight:600;color:var(--pillc,#1F1D1A)}
+body.b6.b6[data-buy=d] .g .act .btn:active .bl{background:#f3efe9}
+body.b6.b6[data-buy=d] .g .act .more{order:5;flex:0 0 100%;padding:16px 0 4px;font-size:24px;letter-spacing:-.02em;color:rgba(31,29,26,.55)}
+/* 5: compact green pill, price beside it */
+
+}
+
+
+/* straw panels page */
+body.k .hero img{object-position:50% 8%}
+.hero:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(20,14,10,.7))}
+.g .btn .bk.set{display:inline}
+/* the house goes up panel by panel: one background, one house, no scroll tricks */
+.bld{max-width:1200px;margin:0 auto;padding:0 4vw clamp(80px,10vw,150px);box-sizing:content-box;font-size:clamp(26px,2.5vw,38px);line-height:1.2;letter-spacing:-.03em;color:rgba(31,29,26,.55)}
+.bld h2{display:inline;font:inherit;font-weight:600;color:#1F1D1A}
+.bld button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;transition:color .25s}
+.bld .sp button.on{color:#1F1D1A}@media(hover:hover){.bld button:hover{color:#1F1D1A}}
+.bld button:focus-visible{outline:2px solid #5E6E38;outline-offset:4px;border-radius:2px}
+.bld .sp{margin:0}.bld .nb{white-space:nowrap}
+.bld canvas{display:block;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 50%;margin:clamp(24px,2.6vw,36px) 0 clamp(18px,1.8vw,26px);background:#8d8f92}
+.bld .ft2{display:flex;justify-content:space-between;align-items:baseline;gap:32px;font-size:clamp(18px,1.4vw,21px);line-height:1.35;letter-spacing:-.01em}
+.bld .ft2 p{margin:0;min-height:1.35em}
+.bld .ft2 button{white-space:nowrap}
+.bld .ft2 p button,.bld .ft2>button{color:#1F1D1A;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.vd{position:fixed;inset:0;z-index:40;display:none;place-items:center;padding:4vw;background:rgba(20,14,10,.88)}
+.vd.on{display:grid}
+.vd div{width:min(1200px,100%,calc((100svh - 160px)*16/9));aspect-ratio:16/9;background:#000}
+.vd iframe{width:100%;height:100%;border:0;display:block}
+.vd button{position:absolute;top:24px;right:4vw;font:500 17px var(--f),sans-serif;color:#fff;background:none;border:0;padding:10px 0;cursor:pointer}
+@media(max-width:760px){.bld{padding-left:0;padding-right:0}.bld .sp,.bld .ft2{padding-left:6vw;padding-right:6vw}.bld canvas{aspect-ratio:1;object-position:93% 50%}.bld .ft2 p{min-height:2.7em}}
+.calc .ch{margin-right:.04em}.calc .cr a{color:#1F1D1A;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}.calc .cr{margin-top:0;line-height:1.4;color:rgba(31,29,26,.45)}.calc .cr b{font-weight:600;color:#1F1D1A;white-space:nowrap}
+@media(min-width:761px){.story .st:nth-child(4) .si{order:2}}
+.cg:not(.ct>.cg){font-size:14px!important;line-height:1.35!important;letter-spacing:0!important;color:rgba(31,29,26,.5)!important;margin:12px 0 0!important;padding:0!important;max-width:none!important}
+.cg button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:6px 0;margin:-6px 0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+@media(hover:hover){.cg button:hover{color:#1F1D1A}.cg.h button:hover{color:#fff}}
+.cg.h{position:absolute;z-index:2;right:4vw;bottom:calc(5vh + 6px);margin:0!important;color:rgba(255,255,255,.75)!important}
+.g .im .cg{position:absolute;z-index:3;left:24px;bottom:18px;margin:0!important;transition:opacity .25s}.g .im .cg button{display:block;text-align:left}.g .im .cg.off{opacity:0;pointer-events:none;visibility:hidden}
+@media(min-width:761px){.story .st:nth-child(2) .sw2,.story .st:nth-child(4) .sw2{order:2}}
+.rl{position:fixed;inset:0;z-index:35;display:grid;place-items:center;padding:24px;background:rgba(25,20,15,.38);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.rl.on{opacity:1;visibility:visible;transition-delay:0s}
+.rl aside{position:relative;width:min(1080px,100%);height:min(720px,calc(100svh - 48px));overflow:auto;overscroll-behavior:contain;background:#cfc5bd;color:#1F1D1A;padding:52px 56px 56px;outline:0;transform:translateY(14px) scale(.985);transition:transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 30px 80px rgba(20,14,10,.25);scrollbar-width:thin}
+.rl.on aside{transform:none}
+.rl .x{position:sticky;top:-36px;float:right;margin:-36px -40px 0 0;width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.7);cursor:pointer;z-index:2}
+.rl .x:before,.rl .x:after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:#1F1D1A;transform:translate(-50%,-50%) rotate(45deg)}.rl .x:after{transform:translate(-50%,-50%) rotate(-45deg)}
+.rl .rh{margin:0 0 32px;font-size:clamp(22px,1.75vw,27px);line-height:1.22;letter-spacing:-.02em;color:rgba(31,29,26,.55)}.rl .rh b{color:#1F1D1A;font-weight:600}
+.rl .rg{columns:2;column-gap:20px}.rl figure{margin:0 0 24px;break-inside:avoid}.rl img{display:block;width:100%;height:auto}.rl figcaption{margin-top:8px;font-size:15px;color:rgba(31,29,26,.62)}
+@media(max-width:760px){.cg.h{left:6vw;right:auto;bottom:calc(10vh - 34px)}.g .im{overflow:visible!important;margin-bottom:38px}.g .im .cg{left:24px;bottom:-14px}.g .im .cg button{display:inline}.story .cg{padding:0 6vw!important}.bld .cg{padding:0 6vw!important}.rl{padding:max(56px,env(safe-area-inset-top)) 10px 10px}.rl aside{height:100%;border-radius:22px;padding:28px 24px}.rl .x{top:0;margin:-8px -6px 0 0}.rl .rg{columns:1}}
+@media(min-width:761px) and (max-width:1100px){.top nav a{white-space:nowrap}.top nav a[href="#qa"],.top nav a[href="#why"],.top nav a[href="#calc"]{display:none}.g .im .cg{left:18px;width:92px}.g .t .act{flex-wrap:wrap;gap:10px 22px}.g .t .act a{white-space:nowrap;margin-left:0!important}}
+@media(min-width:761px){.top .r a{white-space:nowrap}}@media(min-width:1101px) and (max-width:1280px){.top nav a{white-space:nowrap}.top nav a[href="#qa"],.top nav a[href="#why"]{display:none}}@media(min-width:761px) and (max-width:1000px){.top nav a[href="#contacts"],.top .r a:first-child{display:none}}
+.qa{max-width:1200px;margin:0 auto;padding:0 4vw clamp(80px,10vw,150px);box-sizing:content-box}
+.qa h2{font-size:clamp(26px,2.6vw,40px);line-height:1.14;letter-spacing:-.03em;font-weight:600;margin:0 0 clamp(32px,3.6vw,56px)}
+.qa h2 span{color:rgba(31,29,26,.45)}
+.qa dl{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(32px,3.6vw,56px) clamp(24px,3.4vw,52px);margin:0}
+.qa dt{font-size:clamp(22px,1.9vw,30px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin-bottom:.4em}
+.qa dd{margin:0;font-size:clamp(18px,1.4vw,21px);line-height:1.4;letter-spacing:-.01em;color:rgba(31,29,26,.62)}
+@media(max-width:980px){.qa dl{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.qa{padding-left:6vw;padding-right:6vw}.qa dl{grid-template-columns:1fr;gap:28px}}
+.calc .nt{margin-top:1.4em;font-size:clamp(18px,1.4vw,21px);line-height:1.35;letter-spacing:-.01em;color:rgba(31,29,26,.5);max-width:34em}
+/* generated product shots melt into the card; real photos keep their edges */
+@media(min-width:761px){.g .sl:first-child{-webkit-mask:linear-gradient(90deg,#000 80%,transparent);mask:linear-gradient(90deg,#000 80%,transparent)}}
+@media(max-width:760px){.g .sl:first-child{-webkit-mask:linear-gradient(transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
+body .goods #panel .im{aspect-ratio:4/3}#panel .sl:first-child{-webkit-mask:linear-gradient(transparent,#000 3.5%,#000 96.5%,transparent);mask:linear-gradient(transparent,#000 3.5%,#000 96.5%,transparent)}
+body #kit .btn .bz,body #kit .btn .bp{display:none!important}}
+/* every picture melts into the clay towards the text: no frame, no hard edge */
+@media(min-width:761px){.g .sl:not(:first-child){-webkit-mask:linear-gradient(90deg,#000 55%,rgba(0,0,0,.75) 70%,rgba(0,0,0,.25) 84%,transparent 95%);mask:linear-gradient(90deg,#000 55%,rgba(0,0,0,.75) 70%,rgba(0,0,0,.25) 84%,transparent 95%)}}
+@media(max-width:760px){.g .sl:not(:first-child){-webkit-mask:linear-gradient(transparent,rgba(0,0,0,.6) 9%,#000 20%,#000 80%,rgba(0,0,0,.6) 91%,transparent);mask:linear-gradient(transparent,rgba(0,0,0,.6) 9%,#000 20%,#000 80%,rgba(0,0,0,.6) 91%,transparent)}}
+.g .sl:not(:first-child) img{object-position:50% 50%}
+.dr .pic{background-repeat:no-repeat!important;background-size:cover!important}
+@media(min-width:761px){.dr .pic{background-position:var(--px,50%) 50%}}
+@media(max-width:760px){body .goods .g .trk img{transform:none}}
+.ft a{color:inherit;text-decoration:none}@media(max-width:760px){.ft{flex-wrap:wrap;gap:22px 16px}.ft a{flex:0 0 100%;order:-1;color:#1F1D1A;font-size:16px}}
+</style></head><body class="c2 c5 b6 t3 k" data-buy="d">
+<header class="top" id="top">
+ <a href="#"><img class="lw" src="logo-w.png" alt="Натуральные линии"><img class="lk" src="logo-k.png" alt=""></a>
+ <nav><a href="#m">Панели</a><a href="#calc">Калькулятор</a><a href="#why">Почему солома</a><a href="#qa">Вопросы</a><a href="#steps">Как строим</a><a href="./">Штукатурка и краска</a><a href="#contacts">Контакты</a></nav>
+ <div class="r"><a href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener">Магазин</a><a href="tel:+79265196713">+7 926 519-67-13</a></div>
+</header>
+<section class="hero" id="hero">
+ <picture><source media="(max-width:760px)" srcset="s-hero-m.jpg"><img id="ph" src="s-hero.jpg" alt="Стены дома собраны из соломенных панелей"></picture>
+ <h1 class="cap">Соломенные панели.<br> Тёплые. Натуральные.</h1>
+ <p class="cg h">Компьютерная графика. <button type="button" data-real="r-11">Реальные фото</button></p>
+</section>
+<section class="goods" id="m">
+<article class="g" id="panel" style="background:#bdab9d"><div class="im"><button class="ar l" aria-label="Назад"></button><button class="ar r" aria-label="Дальше"></button><div class="trk"><span class="sl"><img src="s-panel.jpg" alt="Соломенная панель в деревянном каркасе"></span><span class="sl"><img src="s-close.jpg" alt="Прессованная солома в каркасе вблизи"></span><span class="sl"><img src="s-cut.jpg" alt="Панель с окном, часть уже под глиняной штукатуркой"></span></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-1">Реальные фото</button></p></div><div class="t"><h2>Панель</h2><p class="what">Деревянный каркас, плотно набитый соломой. Держит дом и сразу его утепляет.</p><div class="act"><a class="btn" href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener"><span class="bl">Купить</span><span class="bk"></span><span class="bz"> от </span><span class="bp">13 750 ₽</span></a><a class="more" data-spec="panel">Характеристики</a></div><p class="help">Внутри дома панели закрывают <a href="./">глиняной штукатуркой</a>. Она защищает солому и держит влажность в доме.</p></div></article>
+<article class="g" id="kit" style="background:#c4b2a6"><div class="im"><button class="ar l" aria-label="Назад"></button><button class="ar r" aria-label="Дальше"></button><div class="trk"><span class="sl"><img src="s-kit.jpg" alt="Макет дома из соломенных панелей"></span><span class="sl"><img src="s-site.jpg" alt="Стены дома собраны из соломенных панелей"></span></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-11">Реальные фото</button></p></div><div class="t"><h2>Домокомплект</h2><p class="what">Все панели на ваш дом, сделанные по проекту. На участке их собирают в закрытый тёплый контур за 7–10 дней.</p><div class="act"><a class="btn" href="tel:+79265196713"><span class="bl">Позвонить</span><span class="bk"></span><span class="bz"> и </span><span class="bp">рассчитать</span></a><a class="more" data-spec="kit">Характеристики</a></div></div></article>
+</section>
+<section class="calc" id="calc">
+ <p class="cq"><b>Калькулятор.</b> Дом <label class="ca"><input id="ca" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" maxlength="4" value="10" placeholder="10" aria-label="Длина дома в метрах"></label> на&nbsp;<label class="ca"><input id="cb" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" maxlength="4" value="8" placeholder="8" aria-label="Ширина дома в метрах"> м</label>, панели по&nbsp;<button type="button" class="ch" id="cw" aria-haspopup="listbox" aria-expanded="false" aria-label="Ширина панели">800 мм</button> в&nbsp;ширину.</p>
+ <p class="cr" id="cr" aria-live="polite"></p>
+ <p class="nt">Наружные стены, один этаж высотой 3 м, без вычета окон и дверей. Точное количество посчитаем по проекту.</p>
+ <div class="pop" id="pop" role="listbox"></div>
+</section>
+<section class="story" id="why"><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-facade.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-3">Реальные фото</button></p></div><p><b>Тепло.</b> Стена 400 мм держит тепло как деревянная толщиной в метр. Щелей между панелями нет, и дом легко протопить печью.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-gable.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-gable">Реальные фото</button></p></div><p><b>Быстро.</b> Домокомплект делаем в среднем три недели. Собирают его без грязи и лишней техники, можно даже зимой.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-room.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-9">Реальные фото</button></p></div><p><b>Тихо.</b> Солома рассеивает звук, глина его гасит. Отдельная звукоизоляция не нужна.</p></div><div class="st"><div class="sw2"><div class="si" style="background-image:url(s-clay.jpg)"></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-9">Реальные фото</button></p></div><p><b>И натурально.</b> Дерево, солома и глина. Стены дышат, влажность в комнатах около 50% в любое время года.</p></div></section>
+<section class="qa" id="qa"><h2>Дом из соломы. <span>Серьёзно?</span></h2><dl><div><dt>Не сгорит?</dt><dd>Солома спрессована так плотно, что внутри нет воздуха. Она обугливается, но не горит. Под штукатуркой стена в испытаниях в США держала огонь почти два часа.</dd></div><div><dt>А мыши?</dt><dd>Панели плотные и точно подогнаны, пустот и щелей в стене нет. Мышам там негде завестись.</dd></div><div><dt>Не сгниёт?</dt><dd>Стена дышит и отдаёт влагу. Сырость внутри не копится, грибку не на чем расти.</dd></div><div><dt>Выдержит?</dt><dd>В Канаде соломенную стену под штукатуркой нагрузили восемью тоннами. Видимых повреждений не было.</dd></div><div><dt>Сколько простоит?</dt><dd>В Америке и Европе такие дома стоят уже больше ста лет.</dd></div><div><dt>Дорогой фундамент?</dt><dd>Не нужен. И фасад подойдёт почти любой: доска, штукатурка, планкен.</dd></div></dl></section>
+<section class="bld" id="steps"><div class="sp"><h2>Как построить дом.</h2> <button type="button" data-s="0">Проект</button>, <button type="button" data-s="1">производство</button>, <button type="button" data-s="2">доставка</button>, <button type="button" data-s="3">сборка</button>, <span class="nb"><button type="button" data-s="4">готовый дом</button>.</span></div><canvas id="bc" width="1536" height="1024" role="img" aria-label="Дом собирают из соломенных панелей: участок, фундамент, панели, стены, готовый дом"></canvas><div class="ft2"><p id="bt"></p><button type="button" id="vo">Посмотреть цех</button></div><p class="cg">Компьютерная графика. <button type="button" data-real="r-11">Реальные фото</button></p></section>
+<div class="vd" id="vd" role="dialog" aria-label="Видео из цеха"><div></div><button type="button">Закрыть</button></div>
+<div class="dr" id="dr"><aside><div class="pic" id="drim"><a class="btn dbtn" id="drb" target="_blank" rel="noopener"></a></div><div class="bd"><div id="drbd"></div><div class="buy"></div></div><span class="x" id="drx">Закрыть</span></aside></div>
+<div class="rl" id="rl" role="dialog" aria-modal="true" aria-label="Реальные фотографии"><aside tabindex="-1"><button type="button" class="x" aria-label="Закрыть"></button><p class="rh"><b>Реальные фотографии.</b></p><div class="rg"><figure id="r-11"><img src="r-11.jpg" alt="Стены дома собирают из панелей" loading="lazy"><figcaption>Стены дома собирают из панелей</figcaption></figure><figure id="r-5"><img src="r-5.jpg" alt="Прессованная солома в каркасе" loading="lazy"><figcaption>Прессованная солома в каркасе</figcaption></figure><figure id="r-9"><img src="r-9.jpg" alt="Образец стены: солома, глина, белая штукатурка" loading="lazy"><figcaption>Образец стены: солома, глина, белая штукатурка</figcaption></figure><figure id="r-3"><img src="r-3.jpg" alt="Фасад из панелей до отделки" loading="lazy"><figcaption>Фасад из панелей до отделки</figcaption></figure><figure id="r-gable"><img src="r-gable.jpg" alt="Фронтон из панелей" loading="lazy"><figcaption>Фронтон из панелей</figcaption></figure><figure id="r-1"><img src="r-1.jpg" alt="Панели на участке" loading="lazy"><figcaption>Панели на участке</figcaption></figure><figure id="r-7"><img src="r-7.jpg" alt="Первые панели стоят" loading="lazy"><figcaption>Первые панели стоят</figcaption></figure><figure id="r-2"><img src="r-2.jpg" alt="Небольшой дом под крышей" loading="lazy"><figcaption>Небольшой дом под крышей</figcaption></figure></div></aside></div>
+<section class="ms" id="about">
+ <div class="mi">
+  <img class="fl" src="birds.svg" alt="">
+  <p><b>О нас.</b> «Натуральные линии» это молодая, быстроразвивающаяся компания на&nbsp;российском рынке. Наша главная задача&nbsp;– экологически чистые отделочные материалы из&nbsp;простых, натуральных и&nbsp;качественных компонентов.</p>
+ </div>
+</section>
+<section class="ct" id="contacts">
+ <p class="ch"><b>Посчитаем панели на&nbsp;ваш дом.</b> Позвоните или пришлите проект на&nbsp;почту.</p>
+ <div class="cg">
+  <div><span>Телефон</span><a href="tel:+79265196713">+7 926 519-67-13</a></div>
+  <div><span>Почта</span><a href="mailto:info@natura-lines.ru">info@natura-lines.ru</a></div>
+  <div><span>Работаем</span>Пн–пт, 9:00–18:00</div>
+  <div><span>Адрес</span><a href="https://yandex.ru/maps/?text=%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2%2C%20%D1%83%D0%BB.%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2C%20108" target="_blank" rel="noopener">Серпухов, ул.&nbsp;Пролетарская,&nbsp;108</a></div>
+ </div>
+ <div class="mp" id="mp" data-w="https://yandex.ru/map-widget/v1/?ll=37.3832%2C54.9217&z=14&pt=37.3832%2C54.9217%2Cpm2dgl&scroll=false&lang=ru_RU"><img src="map.jpg" alt="Карта: Серпухов, ул. Пролетарская, 108"><i></i><a href="https://yandex.ru/maps/?text=%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2%2C%20%D1%83%D0%BB.%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2C%20108" target="_blank" rel="noopener">Построить маршрут</a><small>© Яндекс Карты</small></div>
+</section>
+<footer class="ft"><img src="logo-k.png" alt="Натуральные линии"><span>© Натуральные линии, <span id="yr">2026</span></span><a href="./">Штукатурка и краска</a><script>document.getElementById('yr').textContent=new Date().getFullYear()</script></footer>
+<script>
+const T=document.getElementById('top'),H=document.getElementById('hero');let last=scrollY;
+addEventListener('scroll',()=>{const y=scrollY,past=y>H.offsetHeight-80;T.classList.toggle('solid',past);
+ if(past&&y>last+2)T.classList.add('away');if(y<last-2||!past)T.classList.remove('away');last=y},{passive:true});
+const SP={"panel": {"n": "Панель", "k": "Соломенная панель, СПМСД", "u": "", "lead": "Самонесущая каркасная панель с утеплителем из прессованной соломы. Из таких панелей собирают стены дома для круглогодичной жизни. Дорогой фундамент под них не нужен, фасад подойдёт почти любой.", "s": [["Характеристики", [["Толщина", "400 мм"], ["Высота", "3000 мм"], ["Ширина", "от 400 до 1000 мм"], ["Каркас", "дерево"], ["Утеплитель", "прессованная солома"], ["Плотность соломы", "120–140 кг/м³"]]], ["Цена по ширине", [["400 мм", "13 750 ₽, это 11 458 ₽ за м²"], ["600 мм", "17 442 ₽, это 9 690 ₽ за м²"], ["700 мм", "20 377 ₽, это 9 703 ₽ за м²"], ["800 мм", "22 266 ₽, это 9 278 ₽ за м²"], ["900 мм", "24 380 ₽, это 9 030 ₽ за м²"], ["1000 мм", "26 270 ₽, это 8 757 ₽ за м²"]]]], "props": ["Жёстче обычного каркаса, стены не вибрируют", "Нет мостиков холода и щелей между панелями", "Хорошо глушит звук, особенно вместе с глиной", "Не копит конденсат, стена дышит", "В плотных стенах не заводятся мыши"], "note": "Внутри солому закрывают глиняной штукатуркой. Она добавляет огнестойкости и защищает стену на долгие годы."}, "kit": {"n": "Домокомплект", "k": "Панели на весь дом по вашему проекту", "u": "", "lead": "Полностью закрытый тёплый контур дома. Панели делают на производстве по проекту, на участке их остаётся только собрать.", "s": [["Характеристики", [["Производство", "в среднем 3 недели"], ["Сборка", "7–10 дней"], ["Когда собирать", "в любое время года"], ["Кто собирает", "наша бригада, ваша или вы сами"], ["Проект", "с архитектурной и инженерной экспертизой"], ["Гарантия", "на дефекты производства и перевозки"]]]], "props": ["На участке почти нет шума, грязи и пыли", "Нужен минимум техники", "После установки окон и двери дом герметичен", "Подходит для круглогодичного проживания"], "note": "Цена зависит от проекта. Позвоните, и мы рассчитаем количество панелей."}};
+const D=document.getElementById('dr'),A=D.querySelector('aside'),I=document.getElementById('drim'),B=document.getElementById('drb');
+const dl=r=>'<dl>'+r.map(x=>'<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>').join('')+'</dl>';
+document.addEventListener('click',e=>{const a=e.target.closest('[data-spec]');
+ if(a){const s=SP[a.dataset.spec],g=a.closest('.g'),b=g.querySelector('.btn'),bg=getComputedStyle(g).backgroundColor;
+  A.style.background=bg;A.style.setProperty('--bg',bg);I.style.setProperty('--px',a.dataset.spec==='panel'?'33%':'50%');I.style.backgroundImage='url('+g.querySelector('.trk img').getAttribute('src')+')';
+  B.innerHTML=b.innerHTML;B.href=b.href;B.target=b.target;
+  D.querySelector('.buy').innerHTML='<a href="'+b.href+'"'+(b.target?' target="_blank" rel="noopener"':'')+'>'+b.querySelector('.bl').textContent+'</a>';
+  document.getElementById('drbd').innerHTML='<small>'+s.k+'</small><p class="jl"><b>'+s.n+'</b> '+s.lead+'</p>'+s.s.map(x=>'<h4>'+x[0]+'</h4>'+dl(x[1])).join('')+'<h4>Свойства</h4><ul>'+s.props.map(x=>'<li>'+x+'</li>').join('')+'</ul><h4>Важно</h4><p>'+s.note+'</p>';
+  D.querySelector('.bd').scrollTop=0;D.classList.add('on');return}
+ if(e.target.id==='drx'||e.target===D)D.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key==='Escape')D.classList.remove('on')});
+{const Z=document.getElementById('rl'),A=Z.querySelector('aside');let from=null;
+const shut=()=>{if(!Z.classList.contains('on'))return;Z.classList.remove('on');document.documentElement.style.overflow='';if(from)from.focus({preventScroll:true})};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-real]');if(b){from=b;Z.classList.add('on');document.documentElement.style.overflow='hidden';A.focus({preventScroll:true});
+ const f=document.getElementById(b.dataset.real),im=[...Z.querySelectorAll('img')];im.forEach(i=>i.loading='eager');Promise.all(im.map(i=>i.decode().catch(()=>0))).then(()=>{A.scrollTop=0;const y=f.getBoundingClientRect().bottom-A.getBoundingClientRect().bottom;if(y>0)A.scrollTop=y+32})}
+ else if(e.target===Z||e.target.closest('.rl .x'))shut()});addEventListener('keydown',e=>{if(e.key==='Escape')shut()})}
+document.querySelectorAll('.g').forEach(g=>{const t=g.querySelector('.trk'),n=t.children.length,L=g.querySelector('.ar.l'),R=g.querySelector('.ar.r');
+ const at=()=>Math.round(t.scrollLeft/t.clientWidth),to=i=>t.scrollTo({left:Math.max(0,Math.min(n-1,i))*t.clientWidth});
+ const cg=g.querySelector('.cg'),up=()=>{cg.classList.toggle('off',at()>0);L.hidden=at()==0;R.hidden=at()==n-1};L.onclick=()=>to(at()-1);R.onclick=()=>to(at()+1);t.addEventListener('scroll',up,{passive:true});up();
+ let x0=null,i0=0;t.ondragstart=()=>false;
+ t.addEventListener('pointerdown',e=>{if(e.pointerType=='mouse'){x0=e.clientX;i0=at();t.style.scrollSnapType='none';t.style.scrollBehavior='auto'}});
+ addEventListener('pointermove',e=>{if(x0!==null)t.scrollLeft=i0*t.clientWidth-(e.clientX-x0)});
+ addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;t.style.scrollBehavior='smooth';to(i0+(dx<-40?1:dx>40?-1:0));setTimeout(()=>t.style.scrollSnapType='',450)})});
+{const S=document.getElementById('steps'),K=document.getElementById('bc'),X=K.getContext('2d'),TX=["Архитекторы рисуют дом под вас и&nbsp;ваш участок.", "В&nbsp;среднем три недели делаем панели.", "Привозим на&nbsp;участок весь домокомплект.", "Панель за&nbsp;панелью, 7⁠–⁠10&nbsp;дней. Можно даже зимой.", "Тепло зимой и&nbsp;прохладно летом."],G=[...S.querySelectorAll('[data-s]')],TT=document.getElementById('bt');
+const AT=[0,2.6,5.6,9,14.8],RS=20.5,END=21.8,M=[0,1,2,3,4].map(i=>{const m=new Image();m.src='h'+i+'.webp';return m});
+// panels are cut along the real studs of one photo, so nothing in the house ever changes
+const cut=(xs,top,bot)=>xs.slice(1).map((b,i)=>[xs[i],b].map(([t,o])=>[[t,top(t)],[o,bot(o)]]));
+const lin=(a,b,c,d)=>x=>b+(d-b)*(x-a)/(c-a);
+const LW=cut([[374,370],[409,409],[432,432],[459,459],[489,489],[524,524],[565,565],[611,611],[661,661],[725,725],[798,798],[890,890],[999,999],[1090,1101]],lin(377,369,1089,45),lin(370,659,1100,863));
+const RW=cut([[1090,1101],[1164,1169],[1219,1225],[1291,1295],[1336,1343],[1373,1378],[1423,1427],[1452,1455],[1481,1484]],lin(1089,45,1478,449),lin(1100,863,1482,610));
+const PN=[...LW,...RW],DROP=.5,GAP=(AT[4]-AT[3]-1.1-DROP)/(PN.length-1);
+const BX=[[[425,575],[738,575],[738,634],[640,682],[425,682]],[[750,556],[1026,556],[1026,611],[926,625],[750,607]],[[706,640],[1010,610],[1224,628],[1224,802],[706,802]],[[1168,568],[1434,568],[1434,626],[1334,642],[1168,623]]];
+const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>1-Math.pow(1-x,3),buf=document.createElement('canvas');buf.width=1536;buf.height=1024;const Y=buf.getContext('2d');
+const wipe=(m,k)=>{if(k<=0)return;if(k>=1){X.drawImage(m,0,0);return}const e=-120+k*1776;Y.globalCompositeOperation='copy';Y.drawImage(m,0,0);Y.globalCompositeOperation='destination-in';const g=Y.createLinearGradient(e,0,e+120,0);g.addColorStop(0,'#000');g.addColorStop(1,'transparent');Y.fillStyle=g;Y.fillRect(0,0,1536,1024);X.drawImage(buf,0,0)};
+const draw=t=>{X.globalAlpha=1;X.drawImage(M[0],0,0);wipe(M[1],cl((t-AT[1])/1.1));
+ BX.forEach((b,i)=>{const a=ez(cl((t-AT[2]-i*.28)/.5)),z=1-cl((t-AT[3]-(i+1)*1)/.35);if(a*z<=0)return;X.globalAlpha=Math.min(1,a*1.6)*z;X.save();X.translate(0,-(1-a)*46);X.beginPath();b.forEach((q,j)=>j?X.lineTo(q[0],q[1]):X.moveTo(q[0],q[1]));X.clip();X.drawImage(M[2],0,0);X.restore()});
+ PN.forEach((q,i)=>{const k=cl((t-AT[3]-.2-i*GAP)/DROP);if(k<=0)return;const [[a,d],[b,c]]=q;X.save();X.globalAlpha=cl(k*3);X.translate(0,-70*(1-ez(k)));X.beginPath();X.moveTo(a[0]-.6,a[1]);X.lineTo(b[0]+.6,b[1]);X.lineTo(c[0]+.6,c[1]);X.lineTo(d[0]-.6,d[1]);X.closePath();X.clip();X.drawImage(M[3],0,0);X.restore()});
+ X.globalAlpha=1;wipe(M[4],cl((t-AT[4])/1.4));wipe(M[0],cl((t-RS)/1.3))};
+// it builds itself in a loop; pointing at a word keeps that stage, holding the picture freezes it
+let t=0,prev=0,cur=-1,seen=false,held=false,stay=-1,tm=0;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const last=i=>(i<4?AT[i+1]:RS)-.02,stage=()=>{let c=0;if(t<RS)AT.forEach((a,i)=>{if(t>=a)c=i});return c};
+const show=()=>{draw(t);const c=stage();if(c!==cur){cur=c;TT.innerHTML=TX[c];G.forEach((g,i)=>g.classList.toggle('on',i===c))}};
+const tick=n=>{const d=Math.min(.1,(n-prev)/1000);prev=n;
+ if(seen&&!held&&!document.getElementById('vd').classList.contains('on')){let x=t+d;if(stay>=0)x=Math.max(t,Math.min(x,last(stay)));if(x>=END)x=0;if(x!==t){t=x;show()}}
+ requestAnimationFrame(tick)};
+const go=i=>{clearTimeout(tm);if(calm){t=last(i);show();return}stay=i;if(stage()!==i||t>=RS){t=AT[i];show()}},free=()=>{clearTimeout(tm);stay=-1};
+G.forEach((g,i)=>{g.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearTimeout(tm);tm=setTimeout(()=>go(i),120)}});
+ g.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')free()});
+ g.addEventListener('click',()=>{go(i);if(!calm&&!g.matches(':hover:not(:active)')||matchMedia('(hover:none)').matches)tm=setTimeout(free,(last(i)-t+3)*1000)})});
+K.addEventListener('pointerdown',()=>held=true);['pointerup','pointercancel','blur'].forEach(e=>addEventListener(e,()=>held=false));K.addEventListener('contextmenu',e=>e.preventDefault());
+document.getElementById('vo').addEventListener('click',()=>film());
+Promise.all(M.map(m=>m.decode())).then(()=>{if(calm)t=last(4);show();window.__bld=x=>{seen=false;t=x;show()};window.__t=()=>t;
+ if(!calm){new IntersectionObserver(es=>{seen=es[es.length-1].isIntersecting},{threshold:.35}).observe(K);requestAnimationFrame(n=>{prev=n;tick(n)})}});
+const V=document.getElementById('vd'),B=V.firstElementChild,off=()=>{V.classList.remove('on');B.innerHTML=''};
+const film=()=>{B.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/CksY1nxSCWQ?autoplay=1&rel=0" title="Производство соломенных панелей" allow="autoplay;fullscreen" allowfullscreen></iframe>';V.classList.add('on');V.querySelector('button').focus()};
+V.onclick=e=>{if(!B.contains(e.target))off()};addEventListener('keydown',e=>{if(e.key==='Escape')off()})}
+{const C=document.getElementById('calc'),A=document.getElementById('ca'),A2=document.getElementById('cb'),W=document.getElementById('cw'),R=document.getElementById('cr'),P=document.getElementById('pop'),PR={"400": 13750, "600": 17442, "700": 20377, "800": 22266, "900": 24380, "1000": 26270};let w=800;
+const pl=n=>{const t=n%10,h=n%100;return n+'\u00a0'+(t==1&&h!=11?'панель':t>=2&&t<=4&&(h<12||h>14)?'панели':'панелей')};
+const rub=n=>n.toLocaleString('ru-RU').replace(/\s/g,'\u00a0')+'\u00a0₽';
+const val=e=>Math.max(0,parseFloat(String(e.value||e.placeholder).replace(',','.'))||0);
+const draw=()=>{const side=e=>Math.ceil(Math.round(val(e)*1000)/w),n=2*(side(A)+side(A2)),s=rub(n*PR[w]); // whole panels on every side
+ R.innerHTML='На стены нужно <b>'+pl(n)+'</b>, это <b>'+s+'</b>. <a href="https://nature-material.ru/catalog/stenovye-paneli-i-stroitelnye-bloki/solomennye-paneli-detail.html" target="_blank" rel="noopener">Купить</a>';
+ [A,A2].forEach(e=>e.style.width='calc('+Math.max(1.4,String(e.value||e.placeholder).length+.4)+'ch + .6em)')};
+[A,A2].forEach(e=>{e.addEventListener('focus',()=>setTimeout(()=>e.select(),0));
+e.addEventListener('input',()=>{const v=e.value.replace(/[^0-9.,]/g,'').replace(/([.,].*)[.,]/,'$1');if(v!==e.value)e.value=v;draw()});
+e.addEventListener('keydown',k=>{if(k.key==='Enter')e.blur()});e.addEventListener('blur',()=>{if(!e.value)e.value=e.placeholder;draw()})});
+const close=()=>{P.classList.remove('on');W.classList.remove('open');W.setAttribute('aria-expanded','false')};
+W.onclick=e=>{e.stopPropagation();if(P.classList.contains('on'))return close();W.classList.add('open');W.setAttribute('aria-expanded','true');
+ P.innerHTML=Object.keys(PR).map(k=>'<button type="button" role="option" data-v="'+k+'"'+(k==w?' class="on"':'')+'>'+k+' мм</button>').join('');
+ const r=W.getBoundingClientRect(),q=C.getBoundingClientRect(),x=Math.min(r.left-6,innerWidth-12-P.offsetWidth);P.style.left=(x-q.left)+'px';P.style.top=(r.bottom-q.top+8)+'px';P.classList.add('on');
+ P.querySelectorAll('button').forEach(b=>b.onclick=()=>{w=+b.dataset.v;W.textContent=w+' мм';close();draw()})};
+document.addEventListener('click',e=>{if(!P.contains(e.target))close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});addEventListener('resize',close);draw()}
+</script>
+<script>
+{ // live Yandex map: loads only when the block is near the screen; the tinted picture stays until it is ready
+const m=document.getElementById('mp');
+if(m&&!/claude|anthropic/.test(location.hostname)&&matchMedia('(hover:hover) and (min-width:761px)').matches){ // on phones the picture stays: a live map would catch the finger while scrolling the page
+ const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();
+  const f=document.createElement('iframe');f.src=m.dataset.w;f.loading='lazy';f.title='Яндекс Карты';f.allow='fullscreen';
+  f.onload=()=>setTimeout(()=>m.classList.add('on'),700);m.appendChild(f)},{rootMargin:'600px'});
+ io.observe(m)}
+else if(m){m.style.cursor='pointer';m.addEventListener('click',e=>{if(e.target.tagName!=='A')window.open(m.querySelector('a').href,'_blank')})}
+}
+</script>
+<script>{const D=document.getElementById('dr'),A=D.querySelector('aside');let y0=null;
+A.addEventListener('touchstart',e=>{y0=A.scrollTop<=0?e.touches[0].clientY:null},{passive:true});
+A.addEventListener('touchmove',e=>{if(y0===null)return;const dy=e.touches[0].clientY-y0;if(dy>0){A.style.transition='none';A.style.setProperty('--pull',dy+'px')}},{passive:true});
+A.addEventListener('touchend',e=>{if(y0===null)return;const dy=parseFloat(A.style.getPropertyValue('--pull'))||0;y0=null;A.style.transition='';A.style.setProperty('--pull','0px');if(dy>90)D.classList.remove('on')})}</script></body></html>
